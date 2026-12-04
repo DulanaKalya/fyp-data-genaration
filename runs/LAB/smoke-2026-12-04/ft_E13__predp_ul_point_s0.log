@@ -1,0 +1,16 @@
+[mmtc] initialised from runs/E13/predp_ul_point_s0
+[mmtc] train windows=6,520 val=5,249 test=5,445 params=44,559
+[mmtc] ep   1 train 0.00305 val 0.00246 * (0.5s)
+[urllc] initialised from runs/E13/predp_ul_point_s0
+[urllc] train windows=6,520 val=5,249 test=5,445 params=44,559
+[urllc] ep   1 train 0.00027 val 0.00059 * (0.4s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/LAB/smoke-2026-12-04/ft_E13__predp_ul_point_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+mmtc     5 |      4.00   1.44  0.032 |      5.86 -1.078
+mmtc    10 |      4.08   1.63 -0.008 |      5.86 -1.076
+mmtc    15 |      4.26   2.03 -0.096 |      5.86 -1.079
+urllc    5 |      2.57   1.81  0.575 |      3.18  0.350
+urllc   10 |      2.88   2.14  0.468 |      4.22 -0.145
+urllc   15 |      3.24   2.24  0.326 |      4.73 -0.434

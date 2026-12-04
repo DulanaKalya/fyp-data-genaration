@@ -1,0 +1,50 @@
+[mmtc] initialised from runs/E13/predp_ul_point_s0
+[mmtc] train windows=6,520 val=5,249 test=5,445 params=44,559
+[mmtc] ep   1 train 0.00305 val 0.00246 * (0.5s)
+[mmtc] ep   2 train 0.00250 val 0.00239 * (0.4s)
+[mmtc] ep   3 train 0.00238 val 0.00233 * (0.4s)
+[mmtc] ep   4 train 0.00236 val 0.00231 * (0.4s)
+[mmtc] ep   5 train 0.00235 val 0.00232   (0.4s)
+[mmtc] ep   6 train 0.00234 val 0.00231   (0.4s)
+[mmtc] ep   7 train 0.00233 val 0.00230 * (0.4s)
+[mmtc] ep   8 train 0.00232 val 0.00229 * (0.3s)
+[mmtc] ep   9 train 0.00231 val 0.00231   (0.3s)
+[mmtc] ep  10 train 0.00229 val 0.00232   (0.3s)
+[mmtc] ep  11 train 0.00227 val 0.00233   (0.4s)
+[mmtc] ep  12 train 0.00225 val 0.00234   (0.3s)
+[mmtc] ep  13 train 0.00223 val 0.00234   (0.3s)
+[mmtc] ep  14 train 0.00222 val 0.00233   (0.4s)
+[mmtc] ep  15 train 0.00220 val 0.00234   (0.4s)
+[mmtc] ep  16 train 0.00219 val 0.00234   (0.4s)
+[mmtc] ep  17 train 0.00218 val 0.00239   (0.3s)
+[mmtc] ep  18 train 0.00217 val 0.00242   (0.3s)
+[urllc] initialised from runs/E13/predp_ul_point_s0
+[urllc] train windows=6,520 val=5,249 test=5,445 params=44,559
+[urllc] ep   1 train 0.00027 val 0.00059 * (0.3s)
+[urllc] ep   2 train 0.00018 val 0.00057 * (0.3s)
+[urllc] ep   3 train 0.00015 val 0.00054 * (0.3s)
+[urllc] ep   4 train 0.00014 val 0.00054 * (0.3s)
+[urllc] ep   5 train 0.00013 val 0.00052 * (0.3s)
+[urllc] ep   6 train 0.00013 val 0.00052 * (0.3s)
+[urllc] ep   7 train 0.00012 val 0.00052 * (0.3s)
+[urllc] ep   8 train 0.00012 val 0.00051 * (0.3s)
+[urllc] ep   9 train 0.00011 val 0.00053   (0.3s)
+[urllc] ep  10 train 0.00011 val 0.00053   (0.3s)
+[urllc] ep  11 train 0.00010 val 0.00053   (0.3s)
+[urllc] ep  12 train 0.00010 val 0.00057   (0.3s)
+[urllc] ep  13 train 0.00010 val 0.00057   (0.3s)
+[urllc] ep  14 train 0.00010 val 0.00058   (0.3s)
+[urllc] ep  15 train 0.00009 val 0.00059   (0.3s)
+[urllc] ep  16 train 0.00009 val 0.00061   (0.3s)
+[urllc] ep  17 train 0.00009 val 0.00062   (0.3s)
+[urllc] ep  18 train 0.00009 val 0.00062   (0.3s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/LAB/2026-12-04/ft_E13__predp_ul_point_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+mmtc     5 |      3.83   2.04  0.110 |      5.86 -1.078
+mmtc    10 |      3.96   2.28  0.049 |      5.86 -1.076
+mmtc    15 |      3.96   1.73  0.052 |      5.86 -1.079
+urllc    5 |      2.79   1.91  0.502 |      3.18  0.350
+urllc   10 |      2.97   2.04  0.433 |      4.22 -0.145
+urllc   15 |      3.27   2.39  0.316 |      4.73 -0.434

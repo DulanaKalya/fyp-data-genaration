@@ -1,0 +1,88 @@
+{
+ "direction": "dl",
+ "target": "point",
+ "loss": "mixed",
+ "quantile": null,
+ "target_mode": "level",
+ "model": "predp",
+ "horizon_mode": "all",
+ "horizons_selected": [
+  5,
+  10,
+  15
+ ],
+ "model_horizons": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "lookback": 60,
+ "hidden": 64,
+ "dropout": 0.0,
+ "lr": 0.0001,
+ "batch_size": 32,
+ "max_epochs": 50,
+ "patience": 10,
+ "median_filter": 0,
+ "data": "/home/dulana-karunathilake/Desktop/fyp/fyp-5g-network-slicing/rApp/horizon_pretraining/runs/lab_finetune/2026-12-04/dataset",
+ "sim_version": "lab-ocudu-1",
+ "train_traces": 5,
+ "train_hours": 1.913888888888889,
+ "loss_per_slice": {
+  "embb": "quantile q=0.55",
+  "urllc": "mse",
+  "mmtc": "mse"
+ },
+ "run_id": "LAB/2026-12-04/cand_dl_final",
+ "features": "mixed",
+ "groups": {
+  "embb": {
+   "features": [
+    "embb_req_prb_mean"
+   ],
+   "targets": [
+    "embb_req_prb_mean"
+   ]
+  },
+  "urllc": {
+   "features": [
+    "urllc_req_prb_mean",
+    "urllc_ul_req_prb_mean"
+   ],
+   "targets": [
+    "urllc_req_prb_mean"
+   ]
+  },
+  "mmtc": {
+   "features": [
+    "mmtc_req_prb_mean"
+   ],
+   "targets": [
+    "mmtc_req_prb_mean"
+   ]
+  }
+ },
+ "seed": {
+  "embb": 0,
+  "urllc": 0,
+  "mmtc": 0
+ },
+ "composed_from": {
+  "embb": "LAB/2026-12-04/ft_E16__predp_embb_dl_q55_s0",
+  "urllc": "LAB/2026-12-04/ft_E14__predp_dl_pair_s0",
+  "mmtc": "LAB/2026-12-04/ft_E12__predp_final_point_s0"
+ },
+ "created": "2026-12-04T11:29:32"
+}

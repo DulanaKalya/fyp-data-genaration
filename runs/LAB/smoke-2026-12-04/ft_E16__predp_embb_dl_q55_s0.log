@@ -1,0 +1,10 @@
+[embb] initialised from runs/E16/predp_embb_dl_q55_s0
+[embb] train windows=6,520 val=5,249 test=5,445 params=44,559
+[embb] ep   1 train 0.01597 val 0.01938 * (0.7s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/LAB/smoke-2026-12-04/ft_E16__predp_embb_dl_q55_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+embb     5 |      9.53   5.26  0.652 |      9.64  0.644
+embb    10 |     12.83   8.15  0.369 |     13.24  0.327
+embb    15 |     14.68  10.34  0.171 |     15.81  0.039

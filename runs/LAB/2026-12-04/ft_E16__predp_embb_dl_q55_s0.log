@@ -1,0 +1,25 @@
+[embb] initialised from runs/E16/predp_embb_dl_q55_s0
+[embb] train windows=6,520 val=5,249 test=5,445 params=44,559
+[embb] ep   1 train 0.01597 val 0.01938 * (0.6s)
+[embb] ep   2 train 0.01580 val 0.01928 * (0.4s)
+[embb] ep   3 train 0.01573 val 0.01926 * (0.3s)
+[embb] ep   4 train 0.01570 val 0.01925 * (0.4s)
+[embb] ep   5 train 0.01567 val 0.01923 * (0.4s)
+[embb] ep   6 train 0.01564 val 0.01922 * (0.3s)
+[embb] ep   7 train 0.01559 val 0.01925   (0.4s)
+[embb] ep   8 train 0.01557 val 0.01938   (0.4s)
+[embb] ep   9 train 0.01554 val 0.01944   (0.4s)
+[embb] ep  10 train 0.01552 val 0.01949   (0.4s)
+[embb] ep  11 train 0.01551 val 0.01954   (0.5s)
+[embb] ep  12 train 0.01550 val 0.01958   (0.4s)
+[embb] ep  13 train 0.01548 val 0.01963   (0.4s)
+[embb] ep  14 train 0.01548 val 0.01966   (0.4s)
+[embb] ep  15 train 0.01547 val 0.01973   (0.4s)
+[embb] ep  16 train 0.01546 val 0.01970   (0.4s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/LAB/2026-12-04/ft_E16__predp_embb_dl_q55_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+embb     5 |      9.45   5.26  0.657 |      9.64  0.644
+embb    10 |     12.54   8.09  0.397 |     13.24  0.327
+embb    15 |     14.24  10.21  0.221 |     15.81  0.039

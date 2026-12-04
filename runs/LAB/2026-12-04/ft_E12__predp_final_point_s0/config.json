@@ -1,0 +1,66 @@
+{
+ "run_id": "LAB/2026-12-04/ft_E12__predp_final_point_s0",
+ "model": "predp",
+ "features": "uni",
+ "direction": "dl",
+ "groups": {
+  "mmtc": {
+   "features": [
+    "mmtc_req_prb_mean"
+   ],
+   "targets": [
+    "mmtc_req_prb_mean"
+   ]
+  },
+  "urllc": {
+   "features": [
+    "urllc_req_prb_mean"
+   ],
+   "targets": [
+    "urllc_req_prb_mean"
+   ]
+  }
+ },
+ "horizon_mode": "all",
+ "horizons_selected": [
+  5,
+  10,
+  15
+ ],
+ "model_horizons": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "lookback": 60,
+ "hidden": 64,
+ "dropout": 0.0,
+ "lr": 0.0001,
+ "batch_size": 32,
+ "max_epochs": 50,
+ "patience": 10,
+ "median_filter": 0,
+ "target_mode": "level",
+ "target": "point",
+ "loss": "mse",
+ "quantile": null,
+ "seed": 0,
+ "data": "/home/dulana-karunathilake/Desktop/fyp/fyp-5g-network-slicing/rApp/horizon_pretraining/runs/lab_finetune/2026-12-04/dataset",
+ "sim_version": "lab-ocudu-1",
+ "train_traces": 5,
+ "train_hours": 1.913888888888889,
+ "init_from": "runs/E12/predp_final_point_s0",
+ "created": "2026-12-04T11:28:23"
+}

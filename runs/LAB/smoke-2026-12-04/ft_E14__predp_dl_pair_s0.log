@@ -1,0 +1,10 @@
+[urllc] initialised from runs/E14/predp_dl_pair_s0
+[urllc] train windows=6,520 val=5,249 test=5,445 params=45,071
+[urllc] ep   1 train 0.00037 val 0.00071 * (0.5s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/LAB/smoke-2026-12-04/ft_E14__predp_dl_pair_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+urllc    5 |      3.48   2.62  0.328 |      4.80 -0.282
+urllc   10 |      3.53   2.68  0.308 |      5.75 -0.838
+urllc   15 |      3.84   3.00  0.180 |      5.39 -0.613

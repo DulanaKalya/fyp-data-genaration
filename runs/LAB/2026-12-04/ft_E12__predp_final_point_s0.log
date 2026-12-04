@@ -1,0 +1,58 @@
+[mmtc] initialised from runs/E12/predp_final_point_s0
+[mmtc] train windows=6,520 val=5,249 test=5,445 params=44,559
+[mmtc] ep   1 train 0.00147 val 0.00224 * (0.5s)
+[mmtc] ep   2 train 0.00136 val 0.00217 * (0.3s)
+[mmtc] ep   3 train 0.00131 val 0.00214 * (0.3s)
+[mmtc] ep   4 train 0.00127 val 0.00216   (0.3s)
+[mmtc] ep   5 train 0.00125 val 0.00215   (0.3s)
+[mmtc] ep   6 train 0.00123 val 0.00215   (0.3s)
+[mmtc] ep   7 train 0.00122 val 0.00213 * (0.3s)
+[mmtc] ep   8 train 0.00121 val 0.00212 * (0.3s)
+[mmtc] ep   9 train 0.00120 val 0.00211 * (0.3s)
+[mmtc] ep  10 train 0.00119 val 0.00208 * (0.3s)
+[mmtc] ep  11 train 0.00118 val 0.00209   (0.3s)
+[mmtc] ep  12 train 0.00118 val 0.00206 * (0.3s)
+[mmtc] ep  13 train 0.00117 val 0.00206 * (0.3s)
+[mmtc] ep  14 train 0.00117 val 0.00205 * (0.3s)
+[mmtc] ep  15 train 0.00116 val 0.00206   (0.3s)
+[mmtc] ep  16 train 0.00116 val 0.00207   (0.3s)
+[mmtc] ep  17 train 0.00115 val 0.00206   (0.4s)
+[mmtc] ep  18 train 0.00115 val 0.00207   (0.4s)
+[mmtc] ep  19 train 0.00115 val 0.00209   (0.4s)
+[mmtc] ep  20 train 0.00114 val 0.00205 * (0.3s)
+[mmtc] ep  21 train 0.00114 val 0.00205   (0.3s)
+[mmtc] ep  22 train 0.00114 val 0.00206   (0.4s)
+[mmtc] ep  23 train 0.00113 val 0.00208   (0.3s)
+[mmtc] ep  24 train 0.00113 val 0.00207   (0.4s)
+[mmtc] ep  25 train 0.00112 val 0.00209   (0.4s)
+[mmtc] ep  26 train 0.00112 val 0.00208   (0.3s)
+[mmtc] ep  27 train 0.00112 val 0.00208   (0.4s)
+[mmtc] ep  28 train 0.00111 val 0.00210   (0.5s)
+[mmtc] ep  29 train 0.00111 val 0.00207   (0.3s)
+[mmtc] ep  30 train 0.00111 val 0.00210   (0.4s)
+[urllc] initialised from runs/E12/predp_final_point_s0
+[urllc] train windows=6,520 val=5,249 test=5,445 params=44,559
+[urllc] ep   1 train 0.00038 val 0.00084 * (0.4s)
+[urllc] ep   2 train 0.00029 val 0.00074 * (0.4s)
+[urllc] ep   3 train 0.00026 val 0.00073 * (0.3s)
+[urllc] ep   4 train 0.00024 val 0.00069 * (0.3s)
+[urllc] ep   5 train 0.00022 val 0.00073   (0.3s)
+[urllc] ep   6 train 0.00021 val 0.00070   (0.3s)
+[urllc] ep   7 train 0.00020 val 0.00073   (0.4s)
+[urllc] ep   8 train 0.00020 val 0.00071   (0.3s)
+[urllc] ep   9 train 0.00019 val 0.00071   (0.4s)
+[urllc] ep  10 train 0.00018 val 0.00070   (0.4s)
+[urllc] ep  11 train 0.00017 val 0.00073   (0.4s)
+[urllc] ep  12 train 0.00017 val 0.00077   (0.3s)
+[urllc] ep  13 train 0.00017 val 0.00077   (0.4s)
+[urllc] ep  14 train 0.00016 val 0.00077   (0.4s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/LAB/2026-12-04/ft_E12__predp_final_point_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+mmtc     5 |      2.97   1.64  0.092 |      4.34 -0.945
+mmtc    10 |      3.03   1.68  0.045 |      4.34 -0.960
+mmtc    15 |      3.04   1.32  0.033 |      4.32 -0.958
+urllc    5 |      4.03   2.97  0.096 |      4.80 -0.282
+urllc   10 |      4.13   3.25  0.052 |      5.75 -0.838
+urllc   15 |      3.62   2.88  0.270 |      5.39 -0.613

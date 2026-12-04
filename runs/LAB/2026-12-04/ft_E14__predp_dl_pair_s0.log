@@ -1,0 +1,21 @@
+[urllc] initialised from runs/E14/predp_dl_pair_s0
+[urllc] train windows=6,520 val=5,249 test=5,445 params=45,071
+[urllc] ep   1 train 0.00037 val 0.00071 * (0.6s)
+[urllc] ep   2 train 0.00025 val 0.00069 * (0.4s)
+[urllc] ep   3 train 0.00022 val 0.00072   (0.4s)
+[urllc] ep   4 train 0.00021 val 0.00076   (0.4s)
+[urllc] ep   5 train 0.00020 val 0.00080   (0.4s)
+[urllc] ep   6 train 0.00019 val 0.00083   (0.4s)
+[urllc] ep   7 train 0.00018 val 0.00088   (0.3s)
+[urllc] ep   8 train 0.00017 val 0.00092   (0.4s)
+[urllc] ep   9 train 0.00017 val 0.00094   (0.3s)
+[urllc] ep  10 train 0.00016 val 0.00097   (0.3s)
+[urllc] ep  11 train 0.00016 val 0.00099   (0.3s)
+[urllc] ep  12 train 0.00015 val 0.00100   (0.3s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/LAB/2026-12-04/ft_E14__predp_dl_pair_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+urllc    5 |      3.32   2.57  0.385 |      4.80 -0.282
+urllc   10 |      3.68   2.79  0.248 |      5.75 -0.838
+urllc   15 |      3.86   2.88  0.171 |      5.39 -0.613
