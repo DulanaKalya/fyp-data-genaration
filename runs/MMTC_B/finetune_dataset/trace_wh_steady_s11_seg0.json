@@ -1,0 +1,18 @@
+{
+  "trace_id": "wh_steady_s11_seg0",
+  "session": "wh_steady_s11",
+  "scenario": "wh_steady",
+  "split": "train",
+  "seconds": 1889,
+  "first_end_ns": 1796312225007856000,
+  "source_file": "/home/dulana-karunathilake/Desktop/fyp/fyp-5g-network-slicing/rApp/horizon_pretraining/lab/sessions/wh_steady_s11/wh_steady_s11.jsonl",
+  "source_sha256": "057177b4bceb65d245115dc35df62e96da97ee13e20a8983103e030b5724961d",
+  "interpolated_seconds": {
+    "embb_req_prb_mean": 4,
+    "urllc_req_prb_mean": 10,
+    "mmtc_req_prb_mean": 0,
+    "embb_ul_req_prb_mean": 0,
+    "urllc_ul_req_prb_mean": 0,
+    "mmtc_ul_req_prb_mean": 0
+  }
+}

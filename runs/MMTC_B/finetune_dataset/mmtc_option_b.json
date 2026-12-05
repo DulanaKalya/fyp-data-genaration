@@ -1,0 +1,20 @@
+{
+ "rule_sha256": "4d6aff4b6c4306351d90ab8e8336010a8b15ae9c8bfc835347a3a2268484acac",
+ "split": {
+  "train": [
+   "wh_steady_s01",
+   "wh_ramps_s02",
+   "wh_bursts_s21",
+   "wh_bursts_s06",
+   "wh_steady_s11",
+   "wh_ramps_s23",
+   "wh_bursts_s09"
+  ],
+  "val": [
+   "wh_ramps_s05",
+   "wh_steady_s08",
+   "wh_bursts_s22"
+  ]
+ },
+ "test_split": "copy of val"
+}

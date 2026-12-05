@@ -1,0 +1,18 @@
+{
+  "trace_id": "wh_bursts_s21_seg0",
+  "session": "wh_bursts_s21",
+  "scenario": "wh_bursts",
+  "split": "train",
+  "seconds": 1889,
+  "first_end_ns": 1796298931962681000,
+  "source_file": "/home/dulana-karunathilake/Desktop/fyp/fyp-5g-network-slicing/rApp/horizon_pretraining/lab/sessions/wh_bursts_s21/wh_bursts_s21.jsonl",
+  "source_sha256": "b4aa7cef0e5adf0f20d9bd8a99203367bef0875c40c0ccb697e5c9c95e6fd276",
+  "interpolated_seconds": {
+    "embb_req_prb_mean": 0,
+    "urllc_req_prb_mean": 0,
+    "mmtc_req_prb_mean": 0,
+    "embb_ul_req_prb_mean": 0,
+    "urllc_ul_req_prb_mean": 0,
+    "mmtc_ul_req_prb_mean": 0
+  }
+}

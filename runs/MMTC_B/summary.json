@@ -1,0 +1,61 @@
+{
+ "schema": "mmtc-option-b-run/1",
+ "rule_sha256": "4d6aff4b6c4306351d90ab8e8336010a8b15ae9c8bfc835347a3a2268484acac",
+ "started_utc": "2026-12-05T12:27:05+00:00",
+ "finished_utc": "2026-12-05T12:38:13+00:00",
+ "smoke": false,
+ "device": "train.py default",
+ "peer_git": {
+  "commit": "2f3ff1f5e8afb356f262ebdd59aaed8e2052547a",
+  "branch": "mmtc-option-a",
+  "dirty": false
+ },
+ "rapp_git": {
+  "commit": "2e2bd90a03a46ea3192ce8c860f967289da48e83",
+  "branch": "lstm-train",
+  "dirty": false
+ },
+ "environment": {
+  "python": "3.11.7",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+ },
+ "pretrained": "runs/MMTC_B/mmtc_dl_mean_L60_s0",
+ "finetuned": {
+  "pre": {
+   "run": "runs/MMTC_B/ft_mmtc_dl_pre",
+   "init_from": "runs/MMTC_B/mmtc_dl_mean_L60_s0"
+  },
+  "switch": {
+   "run": "runs/MMTC_B/ft_mmtc_dl_switch",
+   "init_from": "runs/E12/predp_final_point_s0"
+  }
+ },
+ "winner_stage_V": "pre",
+ "val_trio_mean_mae": {
+  "deployed": 1.224,
+  "pre": 0.763,
+  "switch": 0.893,
+  "persistence": 1.39,
+  "trailing_mean": 1.463,
+  "base_median": 0.943,
+  "wave_clock_mean": 0.653
+ },
+ "stage_V_gate": {
+  "pass": false,
+  "reasons": [
+   "5s val MAE 0.819 >= best baseline wave_clock_mean 0.683",
+   "8s val MAE 0.772 >= best baseline wave_clock_mean 0.648",
+   "12s val MAE 0.697 >= best baseline wave_clock_mean 0.627"
+  ]
+ },
+ "next": "option B fails at the val gate: the deployed DL model stays",
+ "selection": "runs/MMTC_B/decision/selection.json",
+ "train_seconds": {
+  "MMTC_B/mmtc_dl_mean_L60_s0": 598.7,
+  "MMTC_B/ft_mmtc_dl_pre": 14.4,
+  "MMTC_B/ft_mmtc_dl_switch": 11.8
+ }
+}

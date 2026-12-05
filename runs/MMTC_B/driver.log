@@ -1,0 +1,20 @@
+[17:57:05] pre-checks passed: B rule sha256 matches and is committed, data and deployed DL model present, rApp tests pass
+[17:57:05] === pre-training: DL mMTC, average-demand target, MAE loss, lookback 60, simulator data ===
+[17:57:05] train MMTC_B/mmtc_dl_mean_L60_s0 -> runs/MMTC_B/mmtc_dl_mean_L60_s0.log
+[18:07:04] done MMTC_B/mmtc_dl_mean_L60_s0 in 10.0 min
+[18:07:04] === stage F: lab fine-tune of both candidates ===
+[18:07:04] mmtc_study.py export-finetune --out /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/finetune_dataset --study b
+{'dataset': '/home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/finetune_dataset', 'splits': {'train': 8, 'val': 4, 'test': 4, 'ood': 0}}
+[18:07:06] train MMTC_B/ft_mmtc_dl_pre -> runs/MMTC_B/ft_mmtc_dl_pre.log
+[18:07:21] done MMTC_B/ft_mmtc_dl_pre in 0.2 min
+[18:07:21] skip confidence for MMTC_B/ft_mmtc_dl_pre (already calibrated)
+[18:07:21] train MMTC_B/ft_mmtc_dl_switch -> runs/MMTC_B/ft_mmtc_dl_switch.log
+[18:07:32] done MMTC_B/ft_mmtc_dl_switch in 0.2 min
+[18:07:32] skip confidence for MMTC_B/ft_mmtc_dl_switch (already calibrated)
+[18:07:32] === stage V: pick one on the lab val split, val gate ===
+[18:07:32] mmtc_study.py b-select --peer /home/dulana-karunathilake/Desktop/Data genaration --data /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/finetune_dataset --out-dir /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/decision
+dl winner: pre | val trio-mean MAE: {'deployed': 1.224, 'pre': 0.763, 'switch': 0.893, 'persistence': 1.39, 'trailing_mean': 1.463, 'base_median': 0.943, 'wave_clock_mean': 0.653} | gate: {'pass': False, 'reasons': ['5s val MAE 0.819 >= best baseline wave_clock_mean 0.683', '8s val MAE 0.772 >= best baseline wave_clock_mean 0.648', '12s val MAE 0.697 >= best baseline wave_clock_mean 0.627']} | option B fails at the val gate: the deployed DL model stays
+[18:08:14] DL: stage V winner = pre; val trio-mean MAE {'deployed': 1.224, 'pre': 0.763, 'switch': 0.893, 'persistence': 1.39, 'trailing_mean': 1.463, 'base_median': 0.943, 'wave_clock_mean': 0.653}
+[18:08:14] DL: val gate FAIL; next: option B fails at the val gate: the deployed DL model stays
+[18:08:14] summary: runs/MMTC_B/summary.json
+[18:08:14] finished. Commit and push runs/MMTC_B/ as MMTC_OPTION_B_HANDOFF.md §5 says.

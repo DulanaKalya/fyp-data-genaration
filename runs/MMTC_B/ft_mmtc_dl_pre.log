@@ -1,0 +1,28 @@
+$ /home/dulana-karunathilake/anaconda3/bin/python -W ignore train.py --data /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/finetune_dataset --init-from runs/MMTC_B/mmtc_dl_mean_L60_s0 --slices mmtc --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --run-name MMTC_B/ft_mmtc_dl_pre
+[mmtc] initialised from runs/MMTC_B/mmtc_dl_mean_L60_s0
+[mmtc] train windows=11,965 val=5,249 test=5,249 params=44,559
+[mmtc] ep   1 train 0.00496 val 0.00597 * (0.8s)
+[mmtc] ep   2 train 0.00446 val 0.00575 * (0.6s)
+[mmtc] ep   3 train 0.00428 val 0.00555 * (0.7s)
+[mmtc] ep   4 train 0.00418 val 0.00551 * (0.6s)
+[mmtc] ep   5 train 0.00409 val 0.00537 * (0.7s)
+[mmtc] ep   6 train 0.00401 val 0.00529 * (0.6s)
+[mmtc] ep   7 train 0.00389 val 0.00517 * (0.6s)
+[mmtc] ep   8 train 0.00368 val 0.00510 * (0.6s)
+[mmtc] ep   9 train 0.00348 val 0.00514   (0.6s)
+[mmtc] ep  10 train 0.00335 val 0.00520   (0.6s)
+[mmtc] ep  11 train 0.00325 val 0.00520   (0.6s)
+[mmtc] ep  12 train 0.00318 val 0.00529   (0.7s)
+[mmtc] ep  13 train 0.00313 val 0.00531   (0.7s)
+[mmtc] ep  14 train 0.00309 val 0.00523   (0.6s)
+[mmtc] ep  15 train 0.00306 val 0.00533   (0.6s)
+[mmtc] ep  16 train 0.00303 val 0.00526   (0.6s)
+[mmtc] ep  17 train 0.00300 val 0.00543   (0.6s)
+[mmtc] ep  18 train 0.00297 val 0.00543   (0.6s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/MMTC_B/ft_mmtc_dl_pre
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+mmtc     5 |      1.99   0.80  0.255 |      3.68 -1.540
+mmtc    10 |      1.33   0.71  0.458 |      3.58 -2.965
+mmtc    15 |      1.06   0.66  0.542 |      3.54 -4.088

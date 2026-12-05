@@ -1,0 +1,6 @@
+$ /home/dulana-karunathilake/anaconda3/bin/python -W ignore mmtc_study.py export-finetune --out /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/finetune_dataset --study b
+{'dataset': '/home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/finetune_dataset', 'splits': {'train': 8, 'val': 4, 'test': 4, 'ood': 0}}
+
+$ /home/dulana-karunathilake/anaconda3/bin/python -W ignore mmtc_study.py b-select --peer /home/dulana-karunathilake/Desktop/Data genaration --data /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/finetune_dataset --out-dir /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_B/decision
+dl winner: pre | val trio-mean MAE: {'deployed': 1.224, 'pre': 0.763, 'switch': 0.893, 'persistence': 1.39, 'trailing_mean': 1.463, 'base_median': 0.943, 'wave_clock_mean': 0.653} | gate: {'pass': False, 'reasons': ['5s val MAE 0.819 >= best baseline wave_clock_mean 0.683', '8s val MAE 0.772 >= best baseline wave_clock_mean 0.648', '12s val MAE 0.697 >= best baseline wave_clock_mean 0.627']} | option B fails at the val gate: the deployed DL model stays
+
