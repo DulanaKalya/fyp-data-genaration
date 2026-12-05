@@ -1,0 +1,39 @@
+$ /home/dulana-karunathilake/anaconda3/bin/python -W ignore train.py --data data/raw_v2 --features uni --slices mmtc --model predp --horizon-mode all --hidden 64 --dropout 0 --lr 0.001 --batch-size 32 --max-epochs 200 --patience 20 --median-filter 0 --target-mode level --target point --loss mse --direction dl --lookback 180 --seed 0 --run-name MMTC_A/mmtc_dl_L180_s0
+[mmtc] train windows=286,104 val=61,308 test=61,308 params=44,559
+[mmtc] ep   1 train 0.00328 val 0.00373 * (14.4s)
+[mmtc] ep   2 train 0.00302 val 0.00366 * (13.6s)
+[mmtc] ep   3 train 0.00298 val 0.00367   (14.1s)
+[mmtc] ep   4 train 0.00296 val 0.00368   (14.3s)
+[mmtc] ep   5 train 0.00294 val 0.00364 * (14.4s)
+[mmtc] ep   6 train 0.00293 val 0.00368   (14.4s)
+[mmtc] ep   7 train 0.00292 val 0.00363 * (14.8s)
+[mmtc] ep   8 train 0.00291 val 0.00363 * (13.4s)
+[mmtc] ep   9 train 0.00290 val 0.00366   (14.3s)
+[mmtc] ep  10 train 0.00289 val 0.00360 * (13.9s)
+[mmtc] ep  11 train 0.00288 val 0.00361   (14.5s)
+[mmtc] ep  12 train 0.00287 val 0.00366   (14.1s)
+[mmtc] ep  13 train 0.00285 val 0.00364   (13.9s)
+[mmtc] ep  14 train 0.00292 val 0.00369   (13.2s)
+[mmtc] ep  15 train 0.00291 val 0.00371   (13.7s)
+[mmtc] ep  16 train 0.00288 val 0.00362   (14.0s)
+[mmtc] ep  17 train 0.00284 val 0.00368   (14.0s)
+[mmtc] ep  18 train 0.00282 val 0.00488   (14.0s)
+[mmtc] ep  19 train 0.00281 val 0.00371   (13.6s)
+[mmtc] ep  20 train 0.00280 val 0.00378   (13.5s)
+[mmtc] ep  21 train 0.00278 val 0.00361   (13.3s)
+[mmtc] ep  22 train 0.00279 val 0.00376   (13.3s)
+[mmtc] ep  23 train 0.00276 val 0.00386   (13.5s)
+[mmtc] ep  24 train 0.00278 val 0.00368   (13.0s)
+[mmtc] ep  25 train 0.00278 val 0.00381   (13.4s)
+[mmtc] ep  26 train 0.00274 val 0.00385   (13.4s)
+[mmtc] ep  27 train 0.00274 val 0.00385   (14.4s)
+[mmtc] ep  28 train 0.00272 val 0.00388   (14.0s)
+[mmtc] ep  29 train 0.00271 val 0.00385   (14.3s)
+[mmtc] ep  30 train 0.00268 val 0.00403   (13.4s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/MMTC_A/mmtc_dl_L180_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+mmtc     5 |      4.04   2.23  0.785 |      4.50  0.733
+mmtc    10 |      4.78   2.67  0.699 |      5.58  0.590
+mmtc    15 |      5.08   2.88  0.660 |      6.01  0.525

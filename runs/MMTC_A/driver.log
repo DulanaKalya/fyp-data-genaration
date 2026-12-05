@@ -1,0 +1,29 @@
+[15:30:36] pre-checks passed: rule sha256 matches, data and deployed runs present, rApp tests pass
+[15:30:36] === stage S: lookback 120 and 180, seed 0, DL and UL ===
+[15:30:36] train MMTC_A/mmtc_dl_L120_s0 -> runs/MMTC_A/mmtc_dl_L120_s0.log
+[15:46:59] done MMTC_A/mmtc_dl_L120_s0 in 16.4 min
+[15:46:59] train MMTC_A/mmtc_dl_L180_s0 -> runs/MMTC_A/mmtc_dl_L180_s0.log
+[15:54:17] done MMTC_A/mmtc_dl_L180_s0 in 7.3 min
+[15:54:17] train MMTC_A/mmtc_ul_L120_s0 -> runs/MMTC_A/mmtc_ul_L120_s0.log
+[16:03:26] done MMTC_A/mmtc_ul_L120_s0 in 9.2 min
+[16:03:26] train MMTC_A/mmtc_ul_L180_s0 -> runs/MMTC_A/mmtc_ul_L180_s0.log
+[16:14:42] done MMTC_A/mmtc_ul_L180_s0 in 11.3 min
+[16:14:42] mmtc_study.py select --peer /home/dulana-karunathilake/Desktop/Data genaration --out-dir /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_A/decision
+dl winner: None | {'L120': {'pass': False, 'reasons': ['5s MAE 2.183 > deployed 2.163', '8s MAE 2.604 > deployed 2.549']}, 'L180': {'pass': False, 'reasons': ['5s MAE 2.183 > deployed 2.163']}} | None | fails at stage S: go to option B
+ul winner: 180 | {'L120': {'pass': False, 'reasons': ['5s MAE 1.699 > deployed 1.690', '12s wins vs persistence 8/18 < 10', '12s MAE 2.237 > deployed 2.142']}, 'L180': {'pass': True, 'reasons': []}} | {'status': 'pending', 'missing_runs': ['/home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_A/mmtc_ul_L180_s1', '/home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_A/mmtc_ul_L180_s2']} | waiting for seed runs (stage S2)
+[16:15:38] DL: stage S winner = None
+[16:15:38] UL: stage S winner = 180
+[16:15:38] === stage S2: seeds 1 and 2 of each winner ===
+[16:15:38] DL: no winner, option A fails at stage S for this direction
+[16:15:38] train MMTC_A/mmtc_ul_L180_s1 -> runs/MMTC_A/mmtc_ul_L180_s1.log
+[16:26:01] done MMTC_A/mmtc_ul_L180_s1 in 10.4 min
+[16:26:01] train MMTC_A/mmtc_ul_L180_s2 -> runs/MMTC_A/mmtc_ul_L180_s2.log
+[16:35:31] done MMTC_A/mmtc_ul_L180_s2 in 9.5 min
+[16:35:31] mmtc_study.py select --peer /home/dulana-karunathilake/Desktop/Data genaration --out-dir /home/dulana-karunathilake/Desktop/Data genaration/runs/MMTC_A/decision
+dl winner: None | {'L120': {'pass': False, 'reasons': ['5s MAE 2.183 > deployed 2.163', '8s MAE 2.604 > deployed 2.549']}, 'L180': {'pass': False, 'reasons': ['5s MAE 2.183 > deployed 2.163']}} | None | fails at stage S: go to option B
+ul winner: 180 | {'L120': {'pass': False, 'reasons': ['5s MAE 1.699 > deployed 1.690', '12s wins vs persistence 8/18 < 10', '12s MAE 2.237 > deployed 2.142']}, 'L180': {'pass': True, 'reasons': []}} | {'status': 'fail', 'reasons': ['5s seed-median MAE 1.698 > deployed 1.690'], 'seed_mae': [{'5': 1.6619048102985525, '8': 1.9586073038928373, '12': 2.129812308426126}, {'5': 1.6983236722704076, '8': 1.8970192073522296, '12': 2.0731228969705224}, {'5': 1.7018157499610684, '8': 1.953715583947138, '12': 2.12993143461013}]} | fails at stage S2: go to option B
+[16:36:54] DL: fails at stage S: go to option B
+[16:36:54] UL: fails at stage S2: go to option B
+[16:36:54] no direction passed stage S2: option A fails; nothing to fine-tune (go to option B)
+[16:36:54] summary: runs/MMTC_A/summary.json
+[16:36:54] finished. Push the outputs listed in MMTC_OPTION_A_HANDOFF.md §5.
