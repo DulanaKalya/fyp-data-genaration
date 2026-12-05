@@ -1,0 +1,22 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset --init-from runs/TGT/mmtc_ul_mean_L180_s0 --slices mmtc --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --run-name TGT/ft_mmtc_ul_mean_L180 --device mps
+[mmtc] initialised from runs/TGT/mmtc_ul_mean_L180_s0
+[mmtc] train windows=11,005 val=4,769 test=4,769 params=44,559
+[mmtc] ep   1 train 0.00806 val 0.00632 * (3.9s)
+[mmtc] ep   2 train 0.00649 val 0.00625 * (3.8s)
+[mmtc] ep   3 train 0.00629 val 0.00648   (3.6s)
+[mmtc] ep   4 train 0.00609 val 0.00714   (3.6s)
+[mmtc] ep   5 train 0.00583 val 0.00757   (3.7s)
+[mmtc] ep   6 train 0.00564 val 0.00759   (4.2s)
+[mmtc] ep   7 train 0.00551 val 0.00762   (4.0s)
+[mmtc] ep   8 train 0.00538 val 0.00756   (4.1s)
+[mmtc] ep   9 train 0.00523 val 0.00747   (4.0s)
+[mmtc] ep  10 train 0.00506 val 0.00781   (3.9s)
+[mmtc] ep  11 train 0.00491 val 0.00814   (3.8s)
+[mmtc] ep  12 train 0.00474 val 0.00834   (3.7s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/TGT/ft_mmtc_ul_mean_L180
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+mmtc     5 |      2.36   0.93  0.138 |      3.93 -1.379
+mmtc    10 |      1.76   0.94  0.206 |      3.85 -2.819
+mmtc    15 |      1.39   0.92  0.333 |      3.82 -4.045

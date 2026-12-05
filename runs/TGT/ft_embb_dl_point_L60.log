@@ -1,0 +1,23 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset --init-from runs/E16/predp_embb_dl_q55_s0 --slices embb --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --loss quantile --quantile 0.5 --run-name TGT/ft_embb_dl_point_L60 --device mps
+[embb] initialised from runs/E16/predp_embb_dl_q55_s0
+[embb] train windows=11,965 val=5,249 test=5,249 params=44,559
+[embb] ep   1 train 0.01728 val 0.01918 * (2.9s)
+[embb] ep   2 train 0.01709 val 0.01914 * (1.9s)
+[embb] ep   3 train 0.01701 val 0.01911 * (1.7s)
+[embb] ep   4 train 0.01698 val 0.01912   (1.6s)
+[embb] ep   5 train 0.01696 val 0.01913   (1.8s)
+[embb] ep   6 train 0.01694 val 0.01915   (1.8s)
+[embb] ep   7 train 0.01692 val 0.01915   (1.8s)
+[embb] ep   8 train 0.01692 val 0.01915   (1.8s)
+[embb] ep   9 train 0.01691 val 0.01917   (1.7s)
+[embb] ep  10 train 0.01690 val 0.01917   (1.5s)
+[embb] ep  11 train 0.01689 val 0.01919   (1.7s)
+[embb] ep  12 train 0.01689 val 0.01921   (1.5s)
+[embb] ep  13 train 0.01688 val 0.01921   (1.5s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/TGT/ft_embb_dl_point_L60
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+embb     5 |      9.51   5.42  0.691 |      9.72  0.678
+embb    10 |     12.66   8.16  0.452 |     13.33  0.391
+embb    15 |     14.53  10.13  0.275 |     15.85  0.137

@@ -1,0 +1,22 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset --init-from runs/TGT/urllc_ul_mean_L60_s0 --slices urllc --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --run-name TGT/ft_urllc_ul_mean_L60 --device mps
+[urllc] initialised from runs/TGT/urllc_ul_mean_L60_s0
+[urllc] train windows=11,965 val=5,249 test=5,249 params=44,559
+[urllc] ep   1 train 0.00297 val 0.00449 * (1.8s)
+[urllc] ep   2 train 0.00263 val 0.00428 * (1.7s)
+[urllc] ep   3 train 0.00251 val 0.00435   (1.7s)
+[urllc] ep   4 train 0.00241 val 0.00439   (1.7s)
+[urllc] ep   5 train 0.00234 val 0.00449   (1.7s)
+[urllc] ep   6 train 0.00228 val 0.00452   (1.7s)
+[urllc] ep   7 train 0.00224 val 0.00449   (1.6s)
+[urllc] ep   8 train 0.00220 val 0.00456   (1.6s)
+[urllc] ep   9 train 0.00217 val 0.00466   (1.7s)
+[urllc] ep  10 train 0.00214 val 0.00465   (1.6s)
+[urllc] ep  11 train 0.00212 val 0.00465   (1.6s)
+[urllc] ep  12 train 0.00210 val 0.00472   (1.7s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/TGT/ft_urllc_ul_mean_L60
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+urllc    5 |      1.87   1.31  0.817 |      3.73  0.274
+urllc   10 |      1.61   1.11  0.816 |      4.61 -0.511
+urllc   15 |      1.50   1.02  0.784 |      4.71 -1.124

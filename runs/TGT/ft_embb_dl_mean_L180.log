@@ -1,0 +1,31 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset --init-from runs/TGT/embb_dl_mean_L180_s0 --slices embb --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --run-name TGT/ft_embb_dl_mean_L180 --device mps
+[embb] initialised from runs/TGT/embb_dl_mean_L180_s0
+[embb] train windows=11,005 val=4,769 test=4,769 params=44,559
+[embb] ep   1 train 0.01070 val 0.01219 * (3.9s)
+[embb] ep   2 train 0.01050 val 0.01206 * (3.7s)
+[embb] ep   3 train 0.01043 val 0.01202 * (3.6s)
+[embb] ep   4 train 0.01040 val 0.01200 * (3.7s)
+[embb] ep   5 train 0.01037 val 0.01199 * (3.7s)
+[embb] ep   6 train 0.01035 val 0.01199 * (3.6s)
+[embb] ep   7 train 0.01034 val 0.01198 * (3.6s)
+[embb] ep   8 train 0.01033 val 0.01198 * (3.6s)
+[embb] ep   9 train 0.01031 val 0.01198   (3.7s)
+[embb] ep  10 train 0.01030 val 0.01198   (3.7s)
+[embb] ep  11 train 0.01029 val 0.01197 * (3.6s)
+[embb] ep  12 train 0.01027 val 0.01197   (3.6s)
+[embb] ep  13 train 0.01026 val 0.01198   (3.7s)
+[embb] ep  14 train 0.01024 val 0.01198   (3.7s)
+[embb] ep  15 train 0.01023 val 0.01199   (3.7s)
+[embb] ep  16 train 0.01022 val 0.01198   (3.6s)
+[embb] ep  17 train 0.01021 val 0.01199   (3.6s)
+[embb] ep  18 train 0.01020 val 0.01201   (3.6s)
+[embb] ep  19 train 0.01019 val 0.01203   (3.7s)
+[embb] ep  20 train 0.01017 val 0.01205   (3.6s)
+[embb] ep  21 train 0.01018 val 0.01204   (3.6s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/TGT/ft_embb_dl_mean_L180
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+embb     5 |      6.43   3.53  0.853 |      6.62  0.844
+embb    10 |      8.04   4.84  0.757 |      8.47  0.730
+embb    15 |      9.15   5.93  0.667 |      9.93  0.608

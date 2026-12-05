@@ -1,0 +1,25 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset --init-from runs/LAB/2026-12-04/ft_E14__predp_dl_pair_s0 --slices urllc --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --loss quantile --quantile 0.5 --run-name TGT/ft_urllc_dl_point_L60 --device mps
+[urllc] initialised from runs/LAB/2026-12-04/ft_E14__predp_dl_pair_s0
+[urllc] train windows=11,965 val=5,249 test=5,249 params=45,071
+[urllc] ep   1 train 0.00582 val 0.01023 * (1.7s)
+[urllc] ep   2 train 0.00525 val 0.01005 * (1.6s)
+[urllc] ep   3 train 0.00503 val 0.00986 * (1.5s)
+[urllc] ep   4 train 0.00485 val 0.00989   (1.6s)
+[urllc] ep   5 train 0.00472 val 0.00979 * (1.5s)
+[urllc] ep   6 train 0.00461 val 0.00991   (1.5s)
+[urllc] ep   7 train 0.00452 val 0.00994   (1.5s)
+[urllc] ep   8 train 0.00445 val 0.00995   (1.5s)
+[urllc] ep   9 train 0.00438 val 0.01020   (1.5s)
+[urllc] ep  10 train 0.00434 val 0.01015   (1.6s)
+[urllc] ep  11 train 0.00430 val 0.01032   (1.5s)
+[urllc] ep  12 train 0.00426 val 0.01026   (1.5s)
+[urllc] ep  13 train 0.00423 val 0.01035   (1.6s)
+[urllc] ep  14 train 0.00420 val 0.01041   (1.6s)
+[urllc] ep  15 train 0.00417 val 0.01028   (1.5s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/TGT/ft_urllc_dl_point_L60
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+urllc    5 |      3.53   2.64  0.586 |      5.74 -0.095
+urllc   10 |      3.62   2.72  0.563 |      7.21 -0.732
+urllc   15 |      3.60   2.71  0.573 |      6.99 -0.613

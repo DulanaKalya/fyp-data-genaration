@@ -1,0 +1,10 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore target_study.py export --out /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset
+{'dataset': '/Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset', 'splits': {'train': 8, 'val': 4, 'test': 4, 'ood': 0}}
+
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore target_study.py select --peer /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset --out-dir /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/decision
+embb_dl: mean lookback 60 (trio MAE {'L60': 4.385, 'L180': 4.391}) | val gain point +0.020, mean +0.053
+embb_ul: mean lookback 180 (trio MAE {'L60': 0.502, 'L180': 0.499}) | val gain point +0.041, mean +0.048
+urllc_dl: mean lookback 180 (trio MAE {'L60': 1.417, 'L180': 1.236}) | val gain point +0.410, mean +0.575
+urllc_ul: mean lookback 60 (trio MAE {'L60': 1.225, 'L180': 1.249}) | val gain point +0.496, mean +0.574
+mmtc_ul: mean lookback 60 (trio MAE {'L60': 0.637, 'L180': 0.942}) | val gain point +0.438, mean +0.548
+

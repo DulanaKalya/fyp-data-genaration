@@ -1,0 +1,96 @@
+{
+ "schema": "target-form-run/1",
+ "stage": "finetune",
+ "rule_sha256": "a129e729e05f2f4698a31c346730cbca962ffcd18a78c9473228b0d4cfba739c",
+ "started_utc": "2026-12-05T16:59:15+00:00",
+ "smoke": false,
+ "device": "mps",
+ "finetuned": {
+  "TGT/ft_embb_dl_point_L60": "runs/E16/predp_embb_dl_q55_s0",
+  "TGT/ft_embb_dl_mean_L60": "runs/TGT/embb_dl_mean_L60_s0",
+  "TGT/ft_embb_dl_mean_L180": "runs/TGT/embb_dl_mean_L180_s0",
+  "TGT/ft_embb_ul_point_L60": "runs/E16/predp_embb_ul_q60_s0",
+  "TGT/ft_embb_ul_mean_L60": "runs/TGT/embb_ul_mean_L60_s0",
+  "TGT/ft_embb_ul_mean_L180": "runs/TGT/embb_ul_mean_L180_s0",
+  "TGT/ft_urllc_dl_point_L60": "runs/LAB/2026-12-04/ft_E14__predp_dl_pair_s0",
+  "TGT/ft_urllc_dl_mean_L60": "runs/TGT/urllc_dl_mean_L60_s0",
+  "TGT/ft_urllc_dl_mean_L180": "runs/TGT/urllc_dl_mean_L180_s0",
+  "TGT/ft_urllc_ul_point_L60": "runs/E13/predp_ul_point_s0",
+  "TGT/ft_urllc_ul_mean_L60": "runs/TGT/urllc_ul_mean_L60_s0",
+  "TGT/ft_urllc_ul_mean_L180": "runs/TGT/urllc_ul_mean_L180_s0",
+  "TGT/ft_mmtc_ul_mean_L60": "runs/TGT/mmtc_ul_mean_L60_s0",
+  "TGT/ft_mmtc_ul_mean_L180": "runs/TGT/mmtc_ul_mean_L180_s0"
+ },
+ "stage_V": {
+  "embb_dl": {
+   "mean_lookback_s": 60,
+   "mean_trio_mae": {
+    "L60": 4.385,
+    "L180": 4.391
+   }
+  },
+  "embb_ul": {
+   "mean_lookback_s": 180,
+   "mean_trio_mae": {
+    "L60": 0.502,
+    "L180": 0.499
+   }
+  },
+  "urllc_dl": {
+   "mean_lookback_s": 180,
+   "mean_trio_mae": {
+    "L60": 1.417,
+    "L180": 1.236
+   }
+  },
+  "urllc_ul": {
+   "mean_lookback_s": 60,
+   "mean_trio_mae": {
+    "L60": 1.225,
+    "L180": 1.249
+   }
+  },
+  "mmtc_ul": {
+   "mean_lookback_s": 60,
+   "mean_trio_mae": {
+    "L60": 0.637,
+    "L180": 0.942
+   }
+  }
+ },
+ "next": "stage C on the new lab sessions: target_study.py confirm --sessions lab/confirm_sessions_mmtc.json --out-dir <peer>/runs/TGT/decision",
+ "finished_utc": "2026-12-05T17:13:50+00:00",
+ "peer_git": {
+  "commit": "79893b1997a7b89507a751df771a0447df374e0b",
+  "branch": "mmtc-option-a",
+  "dirty": false
+ },
+ "rapp_git": {
+  "commit": "e1af4c8d9a2157a3ff2f76ba00ae3ac7e6abfb1a",
+  "branch": "lstm-train",
+  "dirty": false
+ },
+ "environment": {
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "torch": "2.14.1",
+  "cuda": false,
+  "gpu": null
+ },
+ "train_seconds": {
+  "TGT/ft_embb_dl_point_L60": 27.5,
+  "TGT/ft_embb_dl_mean_L60": 61.4,
+  "TGT/ft_embb_dl_mean_L180": 82.2,
+  "TGT/ft_embb_ul_point_L60": 79.9,
+  "TGT/ft_embb_ul_mean_L60": 79.8,
+  "TGT/ft_embb_ul_mean_L180": 165.1,
+  "TGT/ft_urllc_dl_point_L60": 26.8,
+  "TGT/ft_urllc_dl_mean_L60": 23.5,
+  "TGT/ft_urllc_dl_mean_L180": 55.3,
+  "TGT/ft_urllc_ul_point_L60": 59.3,
+  "TGT/ft_urllc_ul_mean_L60": 23.5,
+  "TGT/ft_urllc_ul_mean_L180": 49.4,
+  "TGT/ft_mmtc_ul_mean_L60": 60.3,
+  "TGT/ft_mmtc_ul_mean_L180": 51.7
+ }
+}
