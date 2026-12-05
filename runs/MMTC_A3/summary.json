@@ -1,0 +1,102 @@
+{
+ "schema": "mmtc-option-a3-run/1",
+ "rule_sha256": "7ee252b8356fa71f422d3e0f5fa6ac85e86677cee6d49b1f668c6a6754d7b1eb",
+ "started_utc": "2026-12-05T11:56:18+00:00",
+ "finished_utc": "2026-12-05T12:08:47+00:00",
+ "smoke": false,
+ "device": "mps",
+ "peer_git": {
+  "commit": "0f1f4c62427464e6f7b9420d1d888ef42bf708f0",
+  "branch": "mmtc-option-a",
+  "dirty": false
+ },
+ "rapp_git": {
+  "commit": "7c0f09e9ec2b6929f8755cb8f0590efac012805e",
+  "branch": "lstm-train",
+  "dirty": false
+ },
+ "environment": {
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "torch": "2.14.1",
+  "cuda": false,
+  "gpu": null
+ },
+ "finetuned": {
+  "dl_L60": {
+   "run": "runs/MMTC_A3/ft_mmtc_dl_L60",
+   "init_from": "runs/E12/predp_final_point_s0"
+  },
+  "dl_L120": {
+   "run": "runs/MMTC_A3/ft_mmtc_dl_L120",
+   "init_from": "runs/MMTC_A/mmtc_dl_L120_s0"
+  },
+  "dl_L180": {
+   "run": "runs/MMTC_A3/ft_mmtc_dl_L180",
+   "init_from": "runs/MMTC_A/mmtc_dl_L180_s0"
+  },
+  "ul_L60": {
+   "run": "runs/MMTC_A3/ft_mmtc_ul_L60",
+   "init_from": "runs/E13/predp_ul_point_s0"
+  },
+  "ul_L120": {
+   "run": "runs/MMTC_A3/ft_mmtc_ul_L120",
+   "init_from": "runs/MMTC_A/mmtc_ul_L120_s0"
+  },
+  "ul_L180": {
+   "run": "runs/MMTC_A3/ft_mmtc_ul_L180",
+   "init_from": "runs/MMTC_A/mmtc_ul_L180_s0"
+  }
+ },
+ "winners_stage_V": {
+  "dl": 60,
+  "ul": 120
+ },
+ "val_trio_mean_mae": {
+  "dl": {
+   "deployed": 1.414,
+   "L60": 0.9259,
+   "L120": 0.9277,
+   "L180": 0.9274,
+   "persistence": 1.6516,
+   "base_median": 1.0389,
+   "wave_clock": 0.8202
+  },
+  "ul": {
+   "deployed": 1.5392,
+   "L60": 0.966,
+   "L120": 0.9489,
+   "L180": 0.9534,
+   "persistence": 1.6886,
+   "base_median": 1.023,
+   "wave_clock": 1.0715
+  }
+ },
+ "stage_V_gate": {
+  "dl": {
+   "pass": false,
+   "reasons": [
+    "5s val MAE 0.902 >= best baseline wave_clock 0.798",
+    "8s val MAE 0.926 >= best baseline wave_clock 0.820",
+    "12s val MAE 0.950 >= best baseline wave_clock 0.843"
+   ]
+  },
+  "ul": {
+   "pass": true,
+   "reasons": []
+  }
+ },
+ "next": {
+  "dl": "option A3 fails at the val gate: go to option B",
+  "ul": "stage C on new lab sessions (seeds 31-33, recommended 34-36)"
+ },
+ "selection": "runs/MMTC_A3/decision/selection.json",
+ "train_seconds": {
+  "MMTC_A3/ft_mmtc_dl_L60": 80.2,
+  "MMTC_A3/ft_mmtc_dl_L120": 133.8,
+  "MMTC_A3/ft_mmtc_dl_L180": 138.8,
+  "MMTC_A3/ft_mmtc_ul_L60": 65.3,
+  "MMTC_A3/ft_mmtc_ul_L120": 135.9,
+  "MMTC_A3/ft_mmtc_ul_L180": 184.3
+ }
+}

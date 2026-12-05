@@ -1,0 +1,7 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore mmtc_study.py export-finetune --out /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/finetune_dataset --study a3
+{'dataset': '/Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/finetune_dataset', 'splits': {'train': 8, 'val': 4, 'test': 4, 'ood': 0}}
+
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore mmtc_study.py ft-select --study a3 --peer /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/finetune_dataset --out-dir /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/decision
+dl winner: L 60 | val trio-mean MAE: {'deployed': 1.414, 'L60': 0.9259, 'L120': 0.9277, 'L180': 0.9274, 'persistence': 1.6516, 'base_median': 1.0389, 'wave_clock': 0.8202} | gate: {'pass': False, 'reasons': ['5s val MAE 0.902 >= best baseline wave_clock 0.798', '8s val MAE 0.926 >= best baseline wave_clock 0.820', '12s val MAE 0.950 >= best baseline wave_clock 0.843']} | option A3 fails at the val gate: go to option B
+ul winner: L 120 | val trio-mean MAE: {'deployed': 1.5392, 'L60': 0.966, 'L120': 0.9489, 'L180': 0.9534, 'persistence': 1.6886, 'base_median': 1.023, 'wave_clock': 1.0715} | gate: {'pass': True, 'reasons': []} | stage C on new lab sessions (seeds 31-33, recommended 34-36)
+

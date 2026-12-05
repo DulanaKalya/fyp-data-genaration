@@ -1,0 +1,58 @@
+{
+ "run_id": "MMTC_A3/ft_mmtc_dl_L60",
+ "model": "predp",
+ "features": "uni",
+ "direction": "dl",
+ "groups": {
+  "mmtc": {
+   "features": [
+    "mmtc_req_prb_mean"
+   ],
+   "targets": [
+    "mmtc_req_prb_mean"
+   ]
+  }
+ },
+ "horizon_mode": "all",
+ "horizons_selected": [
+  5,
+  10,
+  15
+ ],
+ "model_horizons": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "lookback": 60,
+ "hidden": 64,
+ "dropout": 0.0,
+ "lr": 0.0001,
+ "batch_size": 32,
+ "max_epochs": 50,
+ "patience": 10,
+ "median_filter": 0,
+ "target_mode": "level",
+ "target": "point",
+ "loss": "quantile",
+ "quantile": 0.5,
+ "seed": 0,
+ "data": "/Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/finetune_dataset",
+ "sim_version": "lab-ocudu-1",
+ "train_traces": 8,
+ "train_hours": 3.4880555555555555,
+ "init_from": "runs/E12/predp_final_point_s0",
+ "created": "2026-12-05T17:26:20"
+}

@@ -1,0 +1,138 @@
+{
+  "sim_version": "lab-ocudu-1",
+  "source": "ran_queue_conservation",
+  "calibrations": {
+    "dl": "peer_dl_v1",
+    "ul": "peer_ul_v1"
+  },
+  "urllc_headroom": 1.35,
+  "directions": [
+    "dl",
+    "ul"
+  ],
+  "config": {
+    "radio": {
+      "total_prb": 162
+    },
+    "slices": {
+      "names": [
+        "embb",
+        "urllc",
+        "mmtc"
+      ]
+    }
+  },
+  "batch": "mmtc_option_a3_finetune",
+  "splits": {
+    "train": [
+      "wh_steady_s01_seg0",
+      "wh_ramps_s02_seg0",
+      "wh_ramps_s02_seg1",
+      "wh_bursts_s21_seg0",
+      "wh_bursts_s06_seg0",
+      "wh_steady_s11_seg0",
+      "wh_bursts_s09_seg0",
+      "wh_ramps_s23_seg0"
+    ],
+    "val": [
+      "wh_ramps_s05_seg0",
+      "wh_steady_s08_seg0",
+      "wh_steady_s08_seg1",
+      "wh_bursts_s22_seg0"
+    ],
+    "test": [
+      "wh_ramps_s05_seg0",
+      "wh_steady_s08_seg0",
+      "wh_steady_s08_seg1",
+      "wh_bursts_s22_seg0"
+    ],
+    "ood": []
+  },
+  "traces": {
+    "wh_steady_s01_seg0": {
+      "split": "train",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_steady_s01",
+      "scenario": "wh_steady"
+    },
+    "wh_ramps_s02_seg0": {
+      "split": "train",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_ramps_s02",
+      "scenario": "wh_ramps"
+    },
+    "wh_ramps_s02_seg1": {
+      "split": "train",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_ramps_s02",
+      "scenario": "wh_ramps"
+    },
+    "wh_bursts_s21_seg0": {
+      "split": "train",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_bursts_s21",
+      "scenario": "wh_bursts"
+    },
+    "wh_ramps_s05_seg0": {
+      "split": "val",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_ramps_s05",
+      "scenario": "wh_ramps"
+    },
+    "wh_bursts_s06_seg0": {
+      "split": "train",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_bursts_s06",
+      "scenario": "wh_bursts"
+    },
+    "wh_steady_s08_seg0": {
+      "split": "val",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_steady_s08",
+      "scenario": "wh_steady"
+    },
+    "wh_steady_s08_seg1": {
+      "split": "val",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_steady_s08",
+      "scenario": "wh_steady"
+    },
+    "wh_bursts_s22_seg0": {
+      "split": "val",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_bursts_s22",
+      "scenario": "wh_bursts"
+    },
+    "wh_steady_s11_seg0": {
+      "split": "train",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_steady_s11",
+      "scenario": "wh_steady"
+    },
+    "wh_bursts_s09_seg0": {
+      "split": "train",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_bursts_s09",
+      "scenario": "wh_bursts"
+    },
+    "wh_ramps_s23_seg0": {
+      "split": "train",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_ramps_s23",
+      "scenario": "wh_ramps"
+    }
+  },
+  "test_split_note": "copy of val: peer train.py needs a test split; not used by any decision"
+}

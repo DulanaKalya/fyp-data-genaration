@@ -1,0 +1,30 @@
+[17:26:18] pre-checks passed: A3 rule sha256 matches and is committed, base models present, rApp tests pass
+[17:26:18] === stage F: lab fine-tune, 2 directions x lookback 60 / 120 / 180 ===
+[17:26:18] mmtc_study.py export-finetune --out /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/finetune_dataset --study a3
+{'dataset': '/Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/finetune_dataset', 'splits': {'train': 8, 'val': 4, 'test': 4, 'ood': 0}}
+[17:26:20] train MMTC_A3/ft_mmtc_dl_L60 -> runs/MMTC_A3/ft_mmtc_dl_L60.log
+[17:27:40] done MMTC_A3/ft_mmtc_dl_L60 in 1.3 min
+[17:27:40] skip confidence for MMTC_A3/ft_mmtc_dl_L60 (already calibrated)
+[17:27:40] train MMTC_A3/ft_mmtc_dl_L120 -> runs/MMTC_A3/ft_mmtc_dl_L120.log
+[17:29:54] done MMTC_A3/ft_mmtc_dl_L120 in 2.2 min
+[17:29:54] skip confidence for MMTC_A3/ft_mmtc_dl_L120 (already calibrated)
+[17:29:54] train MMTC_A3/ft_mmtc_dl_L180 -> runs/MMTC_A3/ft_mmtc_dl_L180.log
+[17:32:12] done MMTC_A3/ft_mmtc_dl_L180 in 2.3 min
+[17:32:12] skip confidence for MMTC_A3/ft_mmtc_dl_L180 (already calibrated)
+[17:32:12] train MMTC_A3/ft_mmtc_ul_L60 -> runs/MMTC_A3/ft_mmtc_ul_L60.log
+[17:33:18] done MMTC_A3/ft_mmtc_ul_L60 in 1.1 min
+[17:33:18] skip confidence for MMTC_A3/ft_mmtc_ul_L60 (already calibrated)
+[17:33:18] train MMTC_A3/ft_mmtc_ul_L120 -> runs/MMTC_A3/ft_mmtc_ul_L120.log
+[17:35:34] done MMTC_A3/ft_mmtc_ul_L120 in 2.3 min
+[17:35:34] skip confidence for MMTC_A3/ft_mmtc_ul_L120 (already calibrated)
+[17:35:34] train MMTC_A3/ft_mmtc_ul_L180 -> runs/MMTC_A3/ft_mmtc_ul_L180.log
+[17:38:38] done MMTC_A3/ft_mmtc_ul_L180 in 3.1 min
+[17:38:38] skip confidence for MMTC_A3/ft_mmtc_ul_L180 (already calibrated)
+[17:38:38] === stage V: pick one per direction on the lab val split ===
+[17:38:38] mmtc_study.py ft-select --study a3 --peer /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/finetune_dataset --out-dir /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A3/decision
+dl winner: L 60 | val trio-mean MAE: {'deployed': 1.414, 'L60': 0.9259, 'L120': 0.9277, 'L180': 0.9274, 'persistence': 1.6516, 'base_median': 1.0389, 'wave_clock': 0.8202} | gate: {'pass': False, 'reasons': ['5s val MAE 0.902 >= best baseline wave_clock 0.798', '8s val MAE 0.926 >= best baseline wave_clock 0.820', '12s val MAE 0.950 >= best baseline wave_clock 0.843']} | option A3 fails at the val gate: go to option B
+ul winner: L 120 | val trio-mean MAE: {'deployed': 1.5392, 'L60': 0.966, 'L120': 0.9489, 'L180': 0.9534, 'persistence': 1.6886, 'base_median': 1.023, 'wave_clock': 1.0715} | gate: {'pass': True, 'reasons': []} | stage C on new lab sessions (seeds 31-33, recommended 34-36)
+[17:38:48] DL: stage V winner = lookback 60 s; val trio-mean MAE {'deployed': 1.414, 'L60': 0.9259, 'L120': 0.9277, 'L180': 0.9274, 'persistence': 1.6516, 'base_median': 1.0389, 'wave_clock': 0.8202}; next: option A3 fails at the val gate: go to option B
+[17:38:48] UL: stage V winner = lookback 120 s; val trio-mean MAE {'deployed': 1.5392, 'L60': 0.966, 'L120': 0.9489, 'L180': 0.9534, 'persistence': 1.6886, 'base_median': 1.023, 'wave_clock': 1.0715}; next: stage C on new lab sessions (seeds 31-33, recommended 34-36)
+[17:38:48] summary: runs/MMTC_A3/summary.json
+[17:38:48] finished. Commit runs/MMTC_A3/ (without finetune_dataset/*.parquet).

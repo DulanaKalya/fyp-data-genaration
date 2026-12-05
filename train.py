@@ -48,7 +48,7 @@ def parse():
     ap.add_argument("--median-filter", type=int, default=1)
     ap.add_argument("--target-mode", choices=["level", "residual"], default="level",
                     help="residual (E9): predict the change from the last value, inputs relative to it")
-    ap.add_argument("--target", choices=["point", "mean", "max"], default="point",
+    ap.add_argument("--target", choices=["point", "mean", "max"], default=None,
                     help="point = demand at t+h (PreNS) | mean / max = average / peak demand over (t, t+h]")
     ap.add_argument("--loss", choices=["mse", "quantile"], default=None,
                     help="default mse; with --init-from: the base run's loss unless given here")
@@ -67,13 +67,15 @@ def parse():
             setattr(a, k, base[k])
         a.target_mode = base.get("target_mode", "level")
         a.direction = base.get("direction", "dl")
-        a.target = base.get("target", "point")
+        if a.target is None:    # an explicit --target overrides the base run's (e.g. point -> mean)
+            a.target = base.get("target", "point")
         if a.loss is None:      # an explicit --loss / --quantile overrides the base run's (e.g. MSE -> MAE)
             a.loss, a.quantile = base.get("loss", "mse"), a.quantile if a.quantile is not None else base.get("quantile")
         if base["horizon_mode"] == "dedicated":
             a.horizons = base["horizons_selected"]
         if a.features == "uni":
             a.slices = [s for s in a.slices if s in base["groups"]]
+    a.target = a.target or "point"
     a.loss = a.loss or "mse"
     a.quantile = a.quantile if a.quantile is not None else 0.9
     h = sorted(a.horizons)
