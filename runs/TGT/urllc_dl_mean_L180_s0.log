@@ -1,0 +1,43 @@
+$ /home/dulana-karunathilake/anaconda3/bin/python -W ignore train.py --data data/raw_v2 --model predp --horizon-mode all --hidden 64 --dropout 0 --lr 0.001 --batch-size 32 --max-epochs 200 --patience 20 --median-filter 0 --target-mode level --target mean --loss quantile --quantile 0.5 --seed 0 --direction dl --features pair --slices urllc --lookback 180 --run-name TGT/urllc_dl_mean_L180_s0
+[urllc] train windows=286,104 val=61,308 test=61,308 params=45,071
+[urllc] ep   1 train 0.01953 val 0.01672 * (15.3s)
+[urllc] ep   2 train 0.01807 val 0.01674   (14.3s)
+[urllc] ep   3 train 0.01732 val 0.01614 * (13.6s)
+[urllc] ep   4 train 0.01685 val 0.01607 * (15.1s)
+[urllc] ep   5 train 0.01661 val 0.01593 * (13.5s)
+[urllc] ep   6 train 0.01650 val 0.01555 * (13.5s)
+[urllc] ep   7 train 0.01617 val 0.01555   (13.6s)
+[urllc] ep   8 train 0.01596 val 0.01552 * (13.4s)
+[urllc] ep   9 train 0.01579 val 0.01552 * (15.1s)
+[urllc] ep  10 train 0.01566 val 0.01530 * (14.4s)
+[urllc] ep  11 train 0.01558 val 0.01531   (14.2s)
+[urllc] ep  12 train 0.01545 val 0.01521 * (13.4s)
+[urllc] ep  13 train 0.01535 val 0.01523   (13.6s)
+[urllc] ep  14 train 0.01527 val 0.01515 * (14.1s)
+[urllc] ep  15 train 0.01518 val 0.01534   (14.8s)
+[urllc] ep  16 train 0.01523 val 0.01525   (15.9s)
+[urllc] ep  17 train 0.01504 val 0.01517   (14.8s)
+[urllc] ep  18 train 0.01498 val 0.01517   (15.7s)
+[urllc] ep  19 train 0.01489 val 0.01542   (18.3s)
+[urllc] ep  20 train 0.01481 val 0.01536   (17.8s)
+[urllc] ep  21 train 0.01475 val 0.01541   (16.8s)
+[urllc] ep  22 train 0.01467 val 0.01546   (15.7s)
+[urllc] ep  23 train 0.01460 val 0.01564   (14.9s)
+[urllc] ep  24 train 0.01455 val 0.01556   (14.6s)
+[urllc] ep  25 train 0.01449 val 0.01551   (15.2s)
+[urllc] ep  26 train 0.01442 val 0.01554   (15.3s)
+[urllc] ep  27 train 0.01436 val 0.01569   (15.3s)
+[urllc] ep  28 train 0.01463 val 0.01620   (14.5s)
+[urllc] ep  29 train 0.01826 val 0.01811   (15.3s)
+[urllc] ep  30 train 0.01880 val 0.01675   (15.0s)
+[urllc] ep  31 train 0.01822 val 0.01725   (14.2s)
+[urllc] ep  32 train 0.01766 val 0.01600   (14.7s)
+[urllc] ep  33 train 0.01605 val 0.01519   (15.1s)
+[urllc] ep  34 train 0.01542 val 0.01517   (15.3s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/TGT/urllc_dl_mean_L180_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+urllc    5 |      6.21   4.00  0.828 |      7.38  0.757
+urllc   10 |      7.43   4.73  0.727 |      9.60  0.543
+urllc   15 |      7.96   5.05  0.656 |     10.78  0.367

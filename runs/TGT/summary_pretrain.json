@@ -1,0 +1,50 @@
+{
+ "schema": "target-form-run/1",
+ "stage": "pretrain",
+ "rule_sha256": "a129e729e05f2f4698a31c346730cbca962ffcd18a78c9473228b0d4cfba739c",
+ "started_utc": "2026-12-05T14:47:56+00:00",
+ "smoke": false,
+ "device": "train.py default",
+ "pretrained": [
+  "runs/TGT/embb_dl_mean_L60_s0",
+  "runs/TGT/embb_dl_mean_L180_s0",
+  "runs/TGT/embb_ul_mean_L60_s0",
+  "runs/TGT/embb_ul_mean_L180_s0",
+  "runs/TGT/urllc_dl_mean_L60_s0",
+  "runs/TGT/urllc_dl_mean_L180_s0",
+  "runs/TGT/urllc_ul_mean_L60_s0",
+  "runs/TGT/urllc_ul_mean_L180_s0",
+  "runs/TGT/mmtc_ul_mean_L60_s0",
+  "runs/TGT/mmtc_ul_mean_L180_s0"
+ ],
+ "finished_utc": "2026-12-05T16:49:16+00:00",
+ "peer_git": {
+  "commit": "02e8ddb31564d76f2cd0bfefeb2e8d6c8627693d",
+  "branch": "mmtc-option-a",
+  "dirty": false
+ },
+ "rapp_git": {
+  "commit": "e1af4c8d9a2157a3ff2f76ba00ae3ac7e6abfb1a",
+  "branch": "lstm-train",
+  "dirty": false
+ },
+ "environment": {
+  "python": "3.11.7",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+ },
+ "train_seconds": {
+  "TGT/embb_dl_mean_L60_s0": 1043.5,
+  "TGT/embb_dl_mean_L180_s0": 1107.5,
+  "TGT/embb_ul_mean_L60_s0": 574.4,
+  "TGT/embb_ul_mean_L180_s0": 609.6,
+  "TGT/urllc_dl_mean_L60_s0": 524.3,
+  "TGT/urllc_dl_mean_L180_s0": 528.0,
+  "TGT/urllc_ul_mean_L60_s0": 533.9,
+  "TGT/urllc_ul_mean_L180_s0": 678.5,
+  "TGT/mmtc_ul_mean_L60_s0": 968.2,
+  "TGT/mmtc_ul_mean_L180_s0": 712.0
+ }
+}

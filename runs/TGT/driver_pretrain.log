@@ -1,0 +1,24 @@
+[20:17:56] pre-checks passed: rule sha256 matches and is committed, inputs present, rApp tests pass
+[20:17:56] === pre-training: average-demand target, MAE loss, 5 series x lookback 60 / 180 ===
+[20:17:56] train TGT/embb_dl_mean_L60_s0 -> runs/TGT/embb_dl_mean_L60_s0.log
+[20:35:20] done TGT/embb_dl_mean_L60_s0 in 17.4 min
+[20:35:20] train TGT/embb_dl_mean_L180_s0 -> runs/TGT/embb_dl_mean_L180_s0.log
+[20:53:47] done TGT/embb_dl_mean_L180_s0 in 18.5 min
+[20:53:47] train TGT/embb_ul_mean_L60_s0 -> runs/TGT/embb_ul_mean_L60_s0.log
+[21:03:22] done TGT/embb_ul_mean_L60_s0 in 9.6 min
+[21:03:22] train TGT/embb_ul_mean_L180_s0 -> runs/TGT/embb_ul_mean_L180_s0.log
+[21:13:31] done TGT/embb_ul_mean_L180_s0 in 10.2 min
+[21:13:31] train TGT/urllc_dl_mean_L60_s0 -> runs/TGT/urllc_dl_mean_L60_s0.log
+[21:22:16] done TGT/urllc_dl_mean_L60_s0 in 8.7 min
+[21:22:16] train TGT/urllc_dl_mean_L180_s0 -> runs/TGT/urllc_dl_mean_L180_s0.log
+[21:31:04] done TGT/urllc_dl_mean_L180_s0 in 8.8 min
+[21:31:04] train TGT/urllc_ul_mean_L60_s0 -> runs/TGT/urllc_ul_mean_L60_s0.log
+[21:39:58] done TGT/urllc_ul_mean_L60_s0 in 8.9 min
+[21:39:58] train TGT/urllc_ul_mean_L180_s0 -> runs/TGT/urllc_ul_mean_L180_s0.log
+[21:51:16] done TGT/urllc_ul_mean_L180_s0 in 11.3 min
+[21:51:16] train TGT/mmtc_ul_mean_L60_s0 -> runs/TGT/mmtc_ul_mean_L60_s0.log
+[22:07:24] done TGT/mmtc_ul_mean_L60_s0 in 16.1 min
+[22:07:24] train TGT/mmtc_ul_mean_L180_s0 -> runs/TGT/mmtc_ul_mean_L180_s0.log
+[22:19:16] done TGT/mmtc_ul_mean_L180_s0 in 11.9 min
+[22:19:17] summary: runs/TGT/summary_pretrain.json
+[22:19:17] finished stage pretrain. Commit runs/TGT/ (without finetune_dataset/*.parquet).
