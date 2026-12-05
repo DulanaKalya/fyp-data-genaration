@@ -1,0 +1,85 @@
+{
+ "schema": "mmtc-option-a2-run/1",
+ "rule_sha256": "e0cdd4b4b9f595e5116dde30cf6560db0a350a4a9b6feb680b610be7eab8daef",
+ "started_utc": "2026-12-05T11:37:15+00:00",
+ "finished_utc": "2026-12-05T11:43:12+00:00",
+ "smoke": false,
+ "device": "mps",
+ "peer_git": {
+  "commit": "33d1920fa4a9e1c56a1baf5611a10efcfaa34d69",
+  "branch": "mmtc-option-a",
+  "dirty": false
+ },
+ "rapp_git": {
+  "commit": "64250f3586428a8209c70ff9e01c03135f6b958a",
+  "branch": "lstm-train",
+  "dirty": false
+ },
+ "environment": {
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "torch": "2.14.1",
+  "cuda": false,
+  "gpu": null
+ },
+ "finetuned": {
+  "dl_L60": {
+   "run": "runs/MMTC_A2/ft_mmtc_dl_L60",
+   "init_from": "runs/E12/predp_final_point_s0"
+  },
+  "dl_L120": {
+   "run": "runs/MMTC_A2/ft_mmtc_dl_L120",
+   "init_from": "runs/MMTC_A/mmtc_dl_L120_s0"
+  },
+  "dl_L180": {
+   "run": "runs/MMTC_A2/ft_mmtc_dl_L180",
+   "init_from": "runs/MMTC_A/mmtc_dl_L180_s0"
+  },
+  "ul_L60": {
+   "run": "runs/MMTC_A2/ft_mmtc_ul_L60",
+   "init_from": "runs/E13/predp_ul_point_s0"
+  },
+  "ul_L120": {
+   "run": "runs/MMTC_A2/ft_mmtc_ul_L120",
+   "init_from": "runs/MMTC_A/mmtc_ul_L120_s0"
+  },
+  "ul_L180": {
+   "run": "runs/MMTC_A2/ft_mmtc_ul_L180",
+   "init_from": "runs/MMTC_A/mmtc_ul_L180_s0"
+  }
+ },
+ "winners_stage_V": {
+  "dl": 180,
+  "ul": 60
+ },
+ "val_trio_mean_mae": {
+  "dl": {
+   "deployed": 1.414,
+   "L60": 1.3961,
+   "L120": 1.5993,
+   "L180": 1.3178,
+   "persistence": 1.6516,
+   "base_median": 1.0389,
+   "wave_clock": 0.8202
+  },
+  "ul": {
+   "deployed": 1.5392,
+   "L60": 1.5048,
+   "L120": 1.734,
+   "L180": 1.6301,
+   "persistence": 1.6886,
+   "base_median": 1.023,
+   "wave_clock": 1.0715
+  }
+ },
+ "selection": "runs/MMTC_A2/decision/selection.json",
+ "train_seconds": {
+  "MMTC_A2/ft_mmtc_dl_L60": 29.3,
+  "MMTC_A2/ft_mmtc_dl_L120": 132.8,
+  "MMTC_A2/ft_mmtc_dl_L180": 45.8,
+  "MMTC_A2/ft_mmtc_ul_L60": 38.0,
+  "MMTC_A2/ft_mmtc_ul_L120": 39.8,
+  "MMTC_A2/ft_mmtc_ul_L180": 59.1
+ },
+ "next": "stage C: record new lab sessions (seeds 31-33, recommended 34-36), then mmtc_study.py a2-confirm --sessions <list> --out-dir <peer>/runs/MMTC_A2/decision"
+}

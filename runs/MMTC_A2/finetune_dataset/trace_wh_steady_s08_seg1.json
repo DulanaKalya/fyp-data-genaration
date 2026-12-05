@@ -1,0 +1,18 @@
+{
+  "trace_id": "wh_steady_s08_seg1",
+  "session": "wh_steady_s08",
+  "scenario": "wh_steady",
+  "split": "val",
+  "seconds": 748,
+  "first_end_ns": 1796307840296747000,
+  "source_file": "/Users/lahirujayaweera/projects/FYPSandbox/fyp-5g-network-slicing/rApp/horizon_pretraining/lab/sessions/wh_steady_s08/wh_steady_s08.jsonl",
+  "source_sha256": "4f821520edae34881095bb1319eb3107fd35d09fd6a293b1a25662e7ae6f03e2",
+  "interpolated_seconds": {
+    "embb_req_prb_mean": 0,
+    "urllc_req_prb_mean": 0,
+    "mmtc_req_prb_mean": 0,
+    "embb_ul_req_prb_mean": 0,
+    "urllc_ul_req_prb_mean": 0,
+    "mmtc_ul_req_prb_mean": 0
+  }
+}

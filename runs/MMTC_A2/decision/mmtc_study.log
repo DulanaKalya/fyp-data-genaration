@@ -1,0 +1,7 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore mmtc_study.py export-finetune --out /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A2/finetune_dataset --study a2
+{'dataset': '/Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A2/finetune_dataset', 'splits': {'train': 8, 'val': 4, 'test': 4, 'ood': 0}}
+
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore mmtc_study.py a2-select --peer /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A2/finetune_dataset --out-dir /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A2/decision
+dl winner: L 180 | val trio-mean MAE: {'deployed': 1.414, 'L60': 1.3961, 'L120': 1.5993, 'L180': 1.3178, 'persistence': 1.6516, 'base_median': 1.0389, 'wave_clock': 0.8202}
+ul winner: L 60 | val trio-mean MAE: {'deployed': 1.5392, 'L60': 1.5048, 'L120': 1.734, 'L180': 1.6301, 'persistence': 1.6886, 'base_median': 1.023, 'wave_clock': 1.0715}
+

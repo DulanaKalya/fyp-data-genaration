@@ -1,0 +1,27 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/MMTC_A2/finetune_dataset --init-from runs/E12/predp_final_point_s0 --slices mmtc --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --run-name MMTC_A2/ft_mmtc_dl_L60 --device mps
+[mmtc] initialised from runs/E12/predp_final_point_s0
+[mmtc] train windows=11,965 val=5,249 test=5,249 params=44,559
+[mmtc] ep   1 train 0.00160 val 0.00218 * (1.7s)
+[mmtc] ep   2 train 0.00148 val 0.00214 * (1.5s)
+[mmtc] ep   3 train 0.00143 val 0.00213 * (1.5s)
+[mmtc] ep   4 train 0.00140 val 0.00210 * (1.5s)
+[mmtc] ep   5 train 0.00137 val 0.00209 * (1.6s)
+[mmtc] ep   6 train 0.00135 val 0.00210   (1.5s)
+[mmtc] ep   7 train 0.00134 val 0.00209 * (1.6s)
+[mmtc] ep   8 train 0.00133 val 0.00215   (1.5s)
+[mmtc] ep   9 train 0.00132 val 0.00214   (1.6s)
+[mmtc] ep  10 train 0.00130 val 0.00219   (1.5s)
+[mmtc] ep  11 train 0.00128 val 0.00225   (1.5s)
+[mmtc] ep  12 train 0.00127 val 0.00231   (1.5s)
+[mmtc] ep  13 train 0.00125 val 0.00231   (1.5s)
+[mmtc] ep  14 train 0.00124 val 0.00231   (1.5s)
+[mmtc] ep  15 train 0.00123 val 0.00232   (1.5s)
+[mmtc] ep  16 train 0.00123 val 0.00232   (1.6s)
+[mmtc] ep  17 train 0.00121 val 0.00227   (1.6s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/MMTC_A2/ft_mmtc_dl_L60
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+mmtc     5 |      3.38   1.44  0.092 |      4.85 -0.870
+mmtc    10 |      3.39   1.37  0.091 |      4.86 -0.871
+mmtc    15 |      3.42   1.40  0.077 |      4.87 -0.875

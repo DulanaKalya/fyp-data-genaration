@@ -50,8 +50,10 @@ def parse():
                     help="residual (E9): predict the change from the last value, inputs relative to it")
     ap.add_argument("--target", choices=["point", "mean", "max"], default="point",
                     help="point = demand at t+h (PreNS) | mean / max = average / peak demand over (t, t+h]")
-    ap.add_argument("--loss", choices=["mse", "quantile"], default="mse")
-    ap.add_argument("--quantile", type=float, default=0.9, help="q for --loss quantile (0.9 = safe side)")
+    ap.add_argument("--loss", choices=["mse", "quantile"], default=None,
+                    help="default mse; with --init-from: the base run's loss unless given here")
+    ap.add_argument("--quantile", type=float, default=None,
+                    help="q for --loss quantile (default 0.9 = safe side; 0.5 = MAE)")
     ap.add_argument("--train-traces", type=int, default=None, help="use only the first N train traces")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
@@ -66,11 +68,14 @@ def parse():
         a.target_mode = base.get("target_mode", "level")
         a.direction = base.get("direction", "dl")
         a.target = base.get("target", "point")
-        a.loss, a.quantile = base.get("loss", "mse"), base.get("quantile", 0.9)
+        if a.loss is None:      # an explicit --loss / --quantile overrides the base run's (e.g. MSE -> MAE)
+            a.loss, a.quantile = base.get("loss", "mse"), a.quantile if a.quantile is not None else base.get("quantile")
         if base["horizon_mode"] == "dedicated":
             a.horizons = base["horizons_selected"]
         if a.features == "uni":
             a.slices = [s for s in a.slices if s in base["groups"]]
+    a.loss = a.loss or "mse"
+    a.quantile = a.quantile if a.quantile is not None else 0.9
     h = sorted(a.horizons)
     if not (1 <= h[0] < h[1] < h[2] <= MAX_H):
         ap.error("horizons must satisfy 1 <= H1 < H2 < H3 <= 15")
