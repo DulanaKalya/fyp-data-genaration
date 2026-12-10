@@ -1,0 +1,103 @@
+{
+ "schema": "final-mixed-models/1",
+ "created": "2026-12-10",
+ "configuration": "peak demand for eMBB DL and UL, average demand for the other four series",
+ "models": {
+  "embb_dl": {
+   "folder": "embb_dl/",
+   "model": "model_embb.pt",
+   "source_run": "runs/PK/ft_embb_dl_max_L60",
+   "target": "max",
+   "form": "peak",
+   "lookback_s": 60,
+   "features": "uni",
+   "unseen_gain_5_8_12": [
+    0.123,
+    0.141,
+    0.156
+   ],
+   "model_sha256": "ea8890acf3b85595f14c83c0d53d48376a46ecfaa98db354a0dc881a0a6f6999",
+   "scaler_sha256": "ded3f31a92abe93fe9c2c67ce0eff03d6fc703c062296aaa2bdb02ea102ed793"
+  },
+  "embb_ul": {
+   "folder": "embb_ul/",
+   "model": "model_embb.pt",
+   "source_run": "runs/PK/ft_embb_ul_max_L60",
+   "target": "max",
+   "form": "peak",
+   "lookback_s": 60,
+   "features": "uni",
+   "unseen_gain_5_8_12": [
+    0.097,
+    0.131,
+    0.156
+   ],
+   "model_sha256": "9def9bb388728b9381caacfb2885b334590627d5da3cc48211faaf47ea226d86",
+   "scaler_sha256": "a41f33ccf3bbf31fc1a03d93af0993ba5d2469ae633b69de5eb166c12630bec7"
+  },
+  "urllc_dl": {
+   "folder": "urllc_dl/",
+   "model": "model_urllc.pt",
+   "source_run": "runs/TGT/ft_urllc_dl_mean_L180",
+   "target": "mean",
+   "form": "average",
+   "lookback_s": 180,
+   "features": "pair",
+   "unseen_gain_5_8_12": [
+    0.119,
+    0.358,
+    0.53
+   ],
+   "model_sha256": "8488ab3a22171bcfcb56fb9ebb98cff1a0c2e535ef031bc51aef3f6769b60722",
+   "scaler_sha256": "973ad4db19c8a679ece0da2a75f336aed97b1492f62424966029c0154800e932"
+  },
+  "urllc_ul": {
+   "folder": "urllc_ul/",
+   "model": "model_urllc.pt",
+   "source_run": "runs/TGT/ft_urllc_ul_mean_L60",
+   "target": "mean",
+   "form": "average",
+   "lookback_s": 60,
+   "features": "uni",
+   "unseen_gain_5_8_12": [
+    0.064,
+    0.27,
+    0.454
+   ],
+   "model_sha256": "d2b8153c7bcd91b5588bec9a089c523065005b2f3c84cbacefcc6769f9e822eb",
+   "scaler_sha256": "5bb3f355cfd93f331ba333e2066e00fa7308a758b6843cb3a9ea83cc9e100260"
+  },
+  "mmtc_dl": {
+   "folder": "mmtc_dl/",
+   "model": "model_mmtc.pt",
+   "source_run": "runs/MMTC_B/ft_mmtc_dl_pre",
+   "target": "mean",
+   "form": "average",
+   "lookback_s": 60,
+   "features": "uni",
+   "unseen_gain_5_8_12": [
+    0.341,
+    0.411,
+    0.46
+   ],
+   "model_sha256": "eda86c17e9c36c1abc2507d7cd27ab724f960ea42a8e6886d258d6feb8ff655d",
+   "scaler_sha256": "93e595fbf3a0237404bf1937e8ab0b2622e8069e9dbdc9bd3302b4a36e5561b7"
+  },
+  "mmtc_ul": {
+   "folder": "mmtc_ul/",
+   "model": "model_mmtc.pt",
+   "source_run": "runs/TGT/ft_mmtc_ul_mean_L60",
+   "target": "mean",
+   "form": "average",
+   "lookback_s": 60,
+   "features": "uni",
+   "unseen_gain_5_8_12": [
+    0.249,
+    0.306,
+    0.443
+   ],
+   "model_sha256": "1c2376e56d984d8df709beb272ede619d25f04ba5a901e469dbe630d2cfeea74",
+   "scaler_sha256": "6dce386d0d41820bee31f5c5539325057504d9cf31ed5c660f9699be0d230829"
+  }
+ }
+}
