@@ -1,0 +1,44 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/PK/finetune_dataset --init-from runs/PK/mmtc_ul_max_L60_s0 --slices mmtc --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --run-name PK/ft_mmtc_ul_max_L60 --device mps
+[mmtc] initialised from runs/PK/mmtc_ul_max_L60_s0
+[mmtc] train windows=11,965 val=5,249 test=5,249 params=44,559
+[mmtc] ep   1 train 0.02439 val 0.02634 * (1.9s)
+[mmtc] ep   2 train 0.02363 val 0.02625 * (1.8s)
+[mmtc] ep   3 train 0.02323 val 0.02620 * (1.7s)
+[mmtc] ep   4 train 0.02251 val 0.02564 * (1.7s)
+[mmtc] ep   5 train 0.01999 val 0.02240 * (1.7s)
+[mmtc] ep   6 train 0.01572 val 0.02145 * (1.7s)
+[mmtc] ep   7 train 0.01482 val 0.02132 * (1.7s)
+[mmtc] ep   8 train 0.01415 val 0.02067 * (1.7s)
+[mmtc] ep   9 train 0.01389 val 0.02078   (1.6s)
+[mmtc] ep  10 train 0.01358 val 0.02065 * (1.7s)
+[mmtc] ep  11 train 0.01319 val 0.02063 * (1.7s)
+[mmtc] ep  12 train 0.01287 val 0.02053 * (1.8s)
+[mmtc] ep  13 train 0.01266 val 0.02051 * (2.2s)
+[mmtc] ep  14 train 0.01252 val 0.02044 * (1.7s)
+[mmtc] ep  15 train 0.01234 val 0.02047   (1.7s)
+[mmtc] ep  16 train 0.01214 val 0.02049   (1.7s)
+[mmtc] ep  17 train 0.01199 val 0.02053   (1.7s)
+[mmtc] ep  18 train 0.01187 val 0.02020 * (1.7s)
+[mmtc] ep  19 train 0.01170 val 0.01987 * (1.7s)
+[mmtc] ep  20 train 0.01151 val 0.02019   (1.7s)
+[mmtc] ep  21 train 0.01133 val 0.01979 * (1.7s)
+[mmtc] ep  22 train 0.01113 val 0.01989   (1.8s)
+[mmtc] ep  23 train 0.01092 val 0.01954 * (1.7s)
+[mmtc] ep  24 train 0.01067 val 0.01951 * (1.7s)
+[mmtc] ep  25 train 0.01052 val 0.01959   (1.6s)
+[mmtc] ep  26 train 0.01040 val 0.01969   (1.6s)
+[mmtc] ep  27 train 0.01020 val 0.02014   (1.7s)
+[mmtc] ep  28 train 0.01006 val 0.02064   (1.7s)
+[mmtc] ep  29 train 0.00988 val 0.02121   (1.7s)
+[mmtc] ep  30 train 0.00975 val 0.02163   (1.7s)
+[mmtc] ep  31 train 0.00961 val 0.02205   (1.7s)
+[mmtc] ep  32 train 0.00936 val 0.02260   (1.7s)
+[mmtc] ep  33 train 0.00916 val 0.02334   (1.7s)
+[mmtc] ep  34 train 0.00897 val 0.02406   (1.7s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/PK/ft_mmtc_ul_max_L60
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+mmtc     5 |      5.06   2.25  0.359 |      6.69 -0.122
+mmtc    10 |      6.10   3.49  0.421 |      9.17 -0.309
+mmtc    15 |      6.31   4.16  0.501 |     11.11 -0.547

@@ -1,0 +1,11 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore peak_study.py export --out /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/PK/finetune_dataset
+{'dataset': '/Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/PK/finetune_dataset', 'splits': {'train': 8, 'val': 4, 'test': 4, 'ood': 0}}
+
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore peak_study.py validate --peer /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/PK/finetune_dataset --out-dir /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/PK/decision
+embb_dl: val gain peak +0.157 (deployed as peak +0.091) | point +0.020, average +0.053
+embb_ul: val gain peak +0.190 (deployed as peak -0.098) | point +0.041, average +0.048
+urllc_dl: val gain peak +0.254 (deployed as peak -0.008) | point +0.410, average +0.575
+urllc_ul: val gain peak +0.207 (deployed as peak -0.215) | point +0.496, average +0.574
+mmtc_dl: val gain peak +0.179 (deployed as peak -0.040) | point   n/a, average +0.450
+mmtc_ul: val gain peak +0.269 (deployed as peak +0.008) | point +0.438, average +0.548
+

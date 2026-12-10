@@ -1,0 +1,64 @@
+{
+ "schema": "target-peak-run/1",
+ "rule_sha256": "7386777536ffb7c024f94224cdfdf7e9de08b7348089ad6e2ffc76f2933a5f59",
+ "started_utc": "2026-12-10T04:02:11+00:00",
+ "smoke": false,
+ "device": "mps",
+ "pretrained": [
+  "runs/PK/embb_dl_max_L60_s0",
+  "runs/PK/embb_ul_max_L60_s0",
+  "runs/PK/urllc_dl_max_L60_s0",
+  "runs/PK/urllc_ul_max_L60_s0",
+  "runs/PK/mmtc_dl_max_L60_s0",
+  "runs/PK/mmtc_ul_max_L60_s0"
+ ],
+ "finetuned": {
+  "runs/PK/ft_embb_dl_max_L60": "runs/PK/embb_dl_max_L60_s0",
+  "runs/PK/ft_embb_ul_max_L60": "runs/PK/embb_ul_max_L60_s0",
+  "runs/PK/ft_urllc_dl_max_L60": "runs/PK/urllc_dl_max_L60_s0",
+  "runs/PK/ft_urllc_ul_max_L60": "runs/PK/urllc_ul_max_L60_s0",
+  "runs/PK/ft_mmtc_dl_max_L60": "runs/PK/mmtc_dl_max_L60_s0",
+  "runs/PK/ft_mmtc_ul_max_L60": "runs/PK/mmtc_ul_max_L60_s0"
+ },
+ "stage_V_peak_gain": {
+  "embb_dl": 0.1571010799613226,
+  "embb_ul": 0.18952235038214202,
+  "urllc_dl": 0.25408950076839915,
+  "urllc_ul": 0.20736731482647505,
+  "mmtc_dl": 0.17906919136989394,
+  "mmtc_ul": 0.2689985440073982
+ },
+ "next": "stage C on the new lab sessions: peak_study.py confirm, then peak_study.py combine",
+ "finished_utc": "2026-12-10T07:38:08+00:00",
+ "peer_git": {
+  "commit": "bb748033c346e1dd7359775d0b58848ade3b3ab5",
+  "branch": "mmtc-option-a",
+  "dirty": false
+ },
+ "rapp_git": {
+  "commit": "5c22974fa38c9f3b54844e035fad0df5b48b7e03",
+  "branch": "lstm-train",
+  "dirty": false
+ },
+ "environment": {
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "torch": "2.14.1",
+  "cuda": false,
+  "gpu": null
+ },
+ "train_seconds": {
+  "PK/embb_dl_max_L60_s0": 2671.6,
+  "PK/embb_ul_max_L60_s0": 2036.1,
+  "PK/urllc_dl_max_L60_s0": 2237.0,
+  "PK/urllc_ul_max_L60_s0": 1491.9,
+  "PK/mmtc_dl_max_L60_s0": 1573.1,
+  "PK/mmtc_ul_max_L60_s0": 2575.8,
+  "PK/ft_embb_dl_max_L60": 52.3,
+  "PK/ft_embb_ul_max_L60": 54.0,
+  "PK/ft_urllc_dl_max_L60": 84.2,
+  "PK/ft_urllc_ul_max_L60": 37.1,
+  "PK/ft_mmtc_dl_max_L60": 74.2,
+  "PK/ft_mmtc_ul_max_L60": 61.6
+ }
+}

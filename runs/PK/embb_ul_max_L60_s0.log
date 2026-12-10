@@ -1,0 +1,45 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data data/raw_v2 --model predp --horizon-mode all --hidden 64 --dropout 0 --lr 0.001 --batch-size 32 --max-epochs 200 --patience 20 --median-filter 0 --target-mode level --target max --loss quantile --quantile 0.5 --lookback 60 --seed 0 --direction ul --features uni --slices embb --run-name PK/embb_ul_max_L60_s0 --device mps
+[embb] train windows=296,184 val=63,468 test=63,468 params=44,559
+[embb] ep   1 train 0.02036 val 0.01933 * (43.6s)
+[embb] ep   2 train 0.01941 val 0.01945   (43.6s)
+[embb] ep   3 train 0.01929 val 0.01911 * (43.5s)
+[embb] ep   4 train 0.01920 val 0.01899 * (43.6s)
+[embb] ep   5 train 0.01915 val 0.01897 * (43.5s)
+[embb] ep   6 train 0.01909 val 0.01889 * (43.5s)
+[embb] ep   7 train 0.01904 val 0.01894   (43.4s)
+[embb] ep   8 train 0.01898 val 0.01904   (43.4s)
+[embb] ep   9 train 0.01896 val 0.01891   (43.6s)
+[embb] ep  10 train 0.01893 val 0.01889 * (43.4s)
+[embb] ep  11 train 0.01890 val 0.01883 * (43.6s)
+[embb] ep  12 train 0.01889 val 0.01884   (43.4s)
+[embb] ep  13 train 0.01888 val 0.01886   (43.7s)
+[embb] ep  14 train 0.01886 val 0.01885   (43.4s)
+[embb] ep  15 train 0.01885 val 0.01888   (43.7s)
+[embb] ep  16 train 0.01884 val 0.01878 * (43.6s)
+[embb] ep  17 train 0.01883 val 0.01880   (44.4s)
+[embb] ep  18 train 0.01881 val 0.01878   (43.4s)
+[embb] ep  19 train 0.01882 val 0.01888   (43.7s)
+[embb] ep  20 train 0.01879 val 0.01879   (43.6s)
+[embb] ep  21 train 0.01878 val 0.01879   (43.5s)
+[embb] ep  22 train 0.01886 val 0.01880   (43.3s)
+[embb] ep  23 train 0.01888 val 0.01893   (43.2s)
+[embb] ep  24 train 0.01879 val 0.01881   (58.2s)
+[embb] ep  25 train 0.01875 val 0.01904   (83.0s)
+[embb] ep  26 train 0.01886 val 0.01881   (82.6s)
+[embb] ep  27 train 0.01873 val 0.01893   (77.3s)
+[embb] ep  28 train 0.01897 val 0.01912   (73.8s)
+[embb] ep  29 train 0.01910 val 0.01904   (80.8s)
+[embb] ep  30 train 0.01896 val 0.01888   (83.1s)
+[embb] ep  31 train 0.01877 val 0.01886   (83.2s)
+[embb] ep  32 train 0.01870 val 0.01890   (80.1s)
+[embb] ep  33 train 0.02022 val 0.01971   (78.1s)
+[embb] ep  34 train 0.01991 val 0.01941   (82.0s)
+[embb] ep  35 train 0.01984 val 0.02013   (76.8s)
+[embb] ep  36 train 0.01980 val 0.01940   (79.4s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/PK/embb_ul_max_L60_s0
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+embb     5 |      7.28   4.18  0.863 |      8.14  0.829
+embb    10 |      9.72   5.81  0.773 |     11.53  0.681
+embb    15 |     11.40   7.07  0.700 |     14.00  0.548

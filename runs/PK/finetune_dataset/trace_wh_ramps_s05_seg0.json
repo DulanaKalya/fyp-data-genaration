@@ -1,0 +1,18 @@
+{
+  "trace_id": "wh_ramps_s05_seg0",
+  "session": "wh_ramps_s05",
+  "scenario": "wh_ramps",
+  "split": "val",
+  "seconds": 1889,
+  "first_end_ns": 1796301438785793000,
+  "source_file": "/Users/lahirujayaweera/projects/FYPSandbox/fyp-5g-network-slicing/rApp/horizon_pretraining/lab/sessions/wh_ramps_s05/wh_ramps_s05.jsonl",
+  "source_sha256": "fd7dda4ca4c5d2a6f4681cb3e2603ebc8b37dca14ae0c7f71af78bbee5b1dc2d",
+  "interpolated_seconds": {
+    "embb_req_prb_mean": 2,
+    "urllc_req_prb_mean": 0,
+    "mmtc_req_prb_mean": 1,
+    "embb_ul_req_prb_mean": 0,
+    "urllc_ul_req_prb_mean": 0,
+    "mmtc_ul_req_prb_mean": 0
+  }
+}

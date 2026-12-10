@@ -1,0 +1,30 @@
+$ /Users/lahirujayaweera/miniforge3/envs/myenv/bin/python -W ignore train.py --data /Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/PK/finetune_dataset --init-from runs/PK/urllc_ul_max_L60_s0 --slices urllc --lr 0.0001 --patience 10 --max-epochs 50 --seed 0 --run-name PK/ft_urllc_ul_max_L60 --device mps
+[urllc] initialised from runs/PK/urllc_ul_max_L60_s0
+[urllc] train windows=11,965 val=5,249 test=5,249 params=44,559
+[urllc] ep   1 train 0.00411 val 0.00705 * (1.9s)
+[urllc] ep   2 train 0.00358 val 0.00635 * (1.7s)
+[urllc] ep   3 train 0.00340 val 0.00619 * (1.7s)
+[urllc] ep   4 train 0.00329 val 0.00608 * (1.7s)
+[urllc] ep   5 train 0.00322 val 0.00605 * (1.7s)
+[urllc] ep   6 train 0.00315 val 0.00608   (1.7s)
+[urllc] ep   7 train 0.00310 val 0.00602 * (1.7s)
+[urllc] ep   8 train 0.00305 val 0.00602   (1.7s)
+[urllc] ep   9 train 0.00301 val 0.00606   (1.7s)
+[urllc] ep  10 train 0.00297 val 0.00601 * (1.7s)
+[urllc] ep  11 train 0.00293 val 0.00604   (1.7s)
+[urllc] ep  12 train 0.00290 val 0.00606   (1.7s)
+[urllc] ep  13 train 0.00287 val 0.00608   (1.7s)
+[urllc] ep  14 train 0.00285 val 0.00611   (1.7s)
+[urllc] ep  15 train 0.00283 val 0.00607   (1.7s)
+[urllc] ep  16 train 0.00280 val 0.00612   (1.7s)
+[urllc] ep  17 train 0.00279 val 0.00611   (1.6s)
+[urllc] ep  18 train 0.00277 val 0.00607   (1.7s)
+[urllc] ep  19 train 0.00275 val 0.00610   (1.6s)
+[urllc] ep  20 train 0.00274 val 0.00605   (1.7s)
+Confidence calibrated (confidence.json)
+
+Run saved: runs/PK/ft_urllc_ul_max_L60
+slice    h | RMSE(PRB)    MAE     R2 | persistence RMSE  R2
+urllc    5 |      2.57   1.71  0.756 |      4.42  0.276
+urllc   10 |      2.77   1.92  0.684 |      6.14 -0.552
+urllc   15 |      2.19   1.44  0.775 |      6.44 -0.942
