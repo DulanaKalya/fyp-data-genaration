@@ -1,0 +1,58 @@
+{
+ "run_id": "TGT/ft_urllc_ul_mean_L60",
+ "model": "predp",
+ "features": "uni",
+ "direction": "ul",
+ "groups": {
+  "urllc": {
+   "features": [
+    "urllc_ul_req_prb_mean"
+   ],
+   "targets": [
+    "urllc_ul_req_prb_mean"
+   ]
+  }
+ },
+ "horizon_mode": "all",
+ "horizons_selected": [
+  5,
+  10,
+  15
+ ],
+ "model_horizons": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "lookback": 60,
+ "hidden": 64,
+ "dropout": 0.0,
+ "lr": 0.0001,
+ "batch_size": 32,
+ "max_epochs": 50,
+ "patience": 10,
+ "median_filter": 0,
+ "target_mode": "level",
+ "target": "mean",
+ "loss": "quantile",
+ "quantile": 0.5,
+ "seed": 0,
+ "data": "/Users/lahirujayaweera/projects/FYPSandbox/fyp-data-genaration/runs/TGT/finetune_dataset",
+ "sim_version": "lab-ocudu-1",
+ "train_traces": 8,
+ "train_hours": 3.4880555555555555,
+ "init_from": "runs/TGT/urllc_ul_mean_L60_s0",
+ "created": "2026-12-05T22:40:19"
+}

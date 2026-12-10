@@ -1,0 +1,100 @@
+{
+ "schema": "target-three-form-decision/1",
+ "rule_sha256": "7386777536ffb7c024f94224cdfdf7e9de08b7348089ad6e2ffc76f2933a5f59",
+ "sessions": [
+  "wh_bursts_s36",
+  "wh_bursts_s40",
+  "wh_ramps_s35",
+  "wh_ramps_s39",
+  "wh_steady_s38",
+  "wh_steady_s41"
+ ],
+ "series": {
+  "embb_dl": {
+   "earlier": {
+    "form": "mean",
+    "gain": 0.027855785678066014
+   },
+   "peak": {
+    "pass": true,
+    "gain": 0.1399907399278623,
+    "reasons": []
+   },
+   "chosen_form": "max",
+   "decision": "adopt the peak model"
+  },
+  "embb_ul": {
+   "earlier": {
+    "form": "point",
+    "gain": 0.05089509711101314
+   },
+   "peak": {
+    "pass": true,
+    "gain": 0.12829984270859796,
+    "reasons": []
+   },
+   "chosen_form": "max",
+   "decision": "adopt the peak model"
+  },
+  "urllc_dl": {
+   "earlier": null,
+   "peak": {
+    "pass": true,
+    "gain": 0.27825954942940073,
+    "reasons": []
+   },
+   "chosen_form": "max",
+   "decision": "adopt the peak model"
+  },
+  "urllc_ul": {
+   "earlier": null,
+   "peak": {
+    "pass": false,
+    "gain": 0.11661860835641351,
+    "reasons": [
+     "5s MAE 1.479 >= persistence 1.459",
+     "5s wins vs persistence 3 < 4",
+     "8s wins vs persistence 3 < 4"
+    ]
+   },
+   "chosen_form": null,
+   "decision": "keep the deployed model"
+  },
+  "mmtc_dl": {
+   "earlier": {
+    "form": "mean",
+    "gain": 0.4038586350222492
+   },
+   "peak": {
+    "pass": false,
+    "gain": -0.01750961617884117,
+    "reasons": [
+     "5s MAE 2.291 >= persistence 2.014",
+     "5s wins vs persistence 2 < 4",
+     "5s MAE 2.291 >= deployed 2.017",
+     "8s wins vs persistence 3 < 4",
+     "12s wins vs persistence 2 < 4"
+    ]
+   },
+   "chosen_form": "mean",
+   "decision": "keep the earlier result: the mean model"
+  },
+  "mmtc_ul": {
+   "earlier": {
+    "form": "point",
+    "gain": 0.458878055702042
+   },
+   "peak": {
+    "pass": false,
+    "gain": 0.012147529841323315,
+    "reasons": [
+     "5s MAE 2.583 >= persistence 2.522",
+     "5s wins vs persistence 1 < 4",
+     "8s wins vs persistence 2 < 4"
+    ]
+   },
+   "chosen_form": "point",
+   "decision": "keep the earlier result: the point model"
+  }
+ }
+}

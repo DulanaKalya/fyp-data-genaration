@@ -1,0 +1,91 @@
+{
+  "sim_version": "lab-ocudu-1",
+  "source": "ran_queue_conservation",
+  "calibrations": {
+    "dl": "peer_dl_v1",
+    "ul": "peer_ul_v1"
+  },
+  "urllc_headroom": 1.35,
+  "directions": [
+    "dl",
+    "ul"
+  ],
+  "config": {
+    "radio": {
+      "total_prb": 162
+    },
+    "slices": {
+      "names": [
+        "embb",
+        "urllc",
+        "mmtc"
+      ]
+    }
+  },
+  "batch": "target_peak_confirm",
+  "splits": {
+    "train": [],
+    "val": [],
+    "test": [
+      "wh_steady_s38_seg0",
+      "wh_ramps_s39_seg0",
+      "wh_bursts_s40_seg0",
+      "wh_bursts_s40_seg1",
+      "wh_ramps_s35_seg0",
+      "wh_bursts_s36_seg0",
+      "wh_steady_s41_seg0"
+    ],
+    "ood": []
+  },
+  "traces": {
+    "wh_steady_s38_seg0": {
+      "split": "test",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_steady_s38",
+      "scenario": "wh_steady"
+    },
+    "wh_ramps_s39_seg0": {
+      "split": "test",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_ramps_s39",
+      "scenario": "wh_ramps"
+    },
+    "wh_bursts_s40_seg0": {
+      "split": "test",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_bursts_s40",
+      "scenario": "wh_bursts"
+    },
+    "wh_bursts_s40_seg1": {
+      "split": "test",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_bursts_s40",
+      "scenario": "wh_bursts"
+    },
+    "wh_ramps_s35_seg0": {
+      "split": "test",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_ramps_s35",
+      "scenario": "wh_ramps"
+    },
+    "wh_bursts_s36_seg0": {
+      "split": "test",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_bursts_s36",
+      "scenario": "wh_bursts"
+    },
+    "wh_steady_s41_seg0": {
+      "split": "test",
+      "profile": "lab",
+      "seed": null,
+      "session": "wh_steady_s41",
+      "scenario": "wh_steady"
+    }
+  }
+}
